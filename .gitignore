@@ -1,0 +1,4 @@
+out/
+env.json
+__pycache__/
+*.pyc
