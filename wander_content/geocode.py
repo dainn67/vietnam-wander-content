@@ -30,15 +30,19 @@ def urllib_get(url: str, headers: dict, timeout: int) -> tuple[int, str]:
 
 
 class MapTiler:
-    def __init__(self, key: str, get=urllib_get):
-        self.key, self.get = key, get
+    def __init__(self, key: str, get=urllib_get, types: str | None = None):
+        """types="poi" finds named places (shops, sights); None also finds addresses."""
+        self.key, self.get, self.types = key, get, types
 
     def search(self, query: str, near: tuple[float, float]) -> list[Hit]:
         q = urllib.parse.quote(query, safe="")
-        params = urllib.parse.urlencode({
+        query_params = {
             "key": self.key, "country": "vn", "language": "vi", "limit": 5,
             "proximity": f"{near[1]},{near[0]}",
-        }, safe=",")
+        }
+        if self.types:
+            query_params["types"] = self.types
+        params = urllib.parse.urlencode(query_params, safe=",")
         try:
             status, text = self.get(f"https://api.maptiler.com/geocoding/{q}.json?{params}",
                                     {"User-Agent": USER_AGENT}, 20)
@@ -100,6 +104,14 @@ def accept(hit: Hit, place_name: str, dest: dict, kind: str = "sight") -> bool:
 class Pinner:
     def __init__(self, services: list):
         self.services = services
+
+    @classmethod
+    def default(cls, maptiler_key: str) -> "Pinner":
+        """Named places on MapTiler, then OpenStreetMap, then MapTiler addresses."""
+        services = [Nominatim()]
+        if maptiler_key:
+            services = [MapTiler(maptiler_key, types="poi"), Nominatim(), MapTiler(maptiler_key)]
+        return cls(services)
 
     def pin(self, name: str, address: str, dest: dict, kind: str = "sight") -> Hit | None:
         queries = []

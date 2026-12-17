@@ -74,6 +74,13 @@ class ServiceTest(unittest.TestCase):
             self.assertIn(part, url)
         self.assertEqual(hits, [Hit(11.9422, 108.4352, "Bánh căn Nhà Chung, Đà Lạt")])
 
+    def test_maptiler_poi_type(self):
+        seen = []
+        MapTiler("K", get=lambda u, h, t: (seen.append(u), (200, '{"features": []}'))[1], types="poi").search("x", (11, 108))
+        self.assertIn("types=poi", seen[0])
+        MapTiler("K", get=lambda u, h, t: (seen.append(u), (200, '{"features": []}'))[1]).search("x", (11, 108))
+        self.assertNotIn("types=", seen[1])
+
     def test_maptiler_http_error_gives_nothing(self):
         hits = MapTiler("K", get=lambda u, h, t: (403, "no")).search("x", (11, 108))
         self.assertEqual(hits, [])
