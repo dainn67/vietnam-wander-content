@@ -1,5 +1,6 @@
 """Minimal Gemini REST client with Google Search grounding."""
 import json
+import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass, field
@@ -15,6 +16,13 @@ class GeminiError(Exception):
 
 class SearchRefused(GeminiError):
     """Google Search is not allowed for this key (usually: billing is off)."""
+
+
+class RateLimited(GeminiError):
+    pass
+
+
+REFUSED_MSG = "Gemini từ chối Google Search: cần bật billing cho key này."
 
 
 @dataclass
@@ -40,22 +48,41 @@ def _refused(status: int, body: str) -> bool:
 
 class Gemini:
     def __init__(self, key: str, post=urllib_post,
-                 model: str = config.GEMINI_MODEL, backup: str | None = config.GEMINI_BACKUP_MODEL):
+                 model: str = config.GEMINI_MODEL, backup: str | None = config.GEMINI_BACKUP_MODEL,
+                 sleep=time.sleep, retries: int = 1, wait_s: float = 30.0):
         self.key, self.post, self.model, self.backup = key, post, model, backup
+        self.sleep, self.retries, self.wait_s = sleep, retries, wait_s
         self.searches = 0  # total search queries used, for the report
 
     def ask(self, system: str, prompt: str, *, search: bool = False,
             schema: dict | None = None, temperature: float = 0.3, timeout: int = 90) -> Answer:
-        try:
-            a = self._ask(self.model, system, prompt, search, schema, temperature, timeout)
-        except SearchRefused:
-            raise
-        except (GeminiError, OSError) as e:
-            if not self.backup or self.backup == self.model:
-                raise GeminiError(str(e)) from e
-            a = self._ask(self.backup, system, prompt, search, schema, temperature, timeout)
-        self.searches += a.searches
-        return a
+        models = [self.model] + ([self.backup] if self.backup and self.backup != self.model else [])
+        last: GeminiError | None = None
+        limited = True
+        for model in models:
+            for attempt in range(self.retries + 1):
+                try:
+                    a = self._ask(model, system, prompt, search, schema, temperature, timeout)
+                    self.searches += a.searches
+                    return a
+                except SearchRefused:
+                    raise
+                except RateLimited as e:
+                    last = e
+                    if attempt < self.retries:
+                        self.sleep(self.wait_s)
+                except GeminiError as e:
+                    last, limited = e, False
+                    break
+        # Free-tier keys answer every search with 429: if a plain call works, search is what's blocked.
+        if search and limited:
+            try:
+                self._ask(models[0], "Trả lời: ok", "ok", False, None, 0.0, 30)
+            except GeminiError:
+                pass
+            else:
+                raise SearchRefused(REFUSED_MSG)
+        raise last or GeminiError("no model answered")
 
     def _ask(self, model, system, prompt, search, schema, temperature, timeout) -> Answer:
         cfg: dict = {"temperature": temperature}
@@ -76,7 +103,9 @@ class Gemini:
         except OSError as e:
             raise GeminiError(f"{model} unreachable: {e}") from e
         if search and _refused(status, text):
-            raise SearchRefused(f"Gemini từ chối Google Search: cần bật billing cho key này. ({text[:300]})")
+            raise SearchRefused(f"{REFUSED_MSG} ({text[:300]})")
+        if status in (429, 503):
+            raise RateLimited(f"{model} HTTP {status}: {text[:300]}")
         if status != 200:
             raise GeminiError(f"{model} HTTP {status}: {text[:500]}")
         data = json.loads(text)

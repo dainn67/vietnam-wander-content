@@ -53,9 +53,10 @@ class GeminiTest(unittest.TestCase):
         self.assertIn("gemini-3.5-flash-lite", post.calls[1][0])
 
     def test_both_fail_raises(self):
-        post = FakePost((500, "a"), (503, "b"))
+        post = FakePost((500, "a"), (503, "b"), (503, "c"))
         with self.assertRaises(GeminiError):
-            Gemini("k", post=post).ask("s", "p")
+            Gemini("k", post=post, sleep=lambda s: None).ask("s", "p")
+        self.assertEqual(len(post.calls), 3)
 
     def test_billing_refusal_raises_search_refused(self):
         body = json.dumps({"error": {"code": 400, "message": "Search Grounding requires billing to be enabled"}})
@@ -63,6 +64,21 @@ class GeminiTest(unittest.TestCase):
         with self.assertRaises(SearchRefused):
             Gemini("k", post=post).ask("s", "p", search=True)
         self.assertEqual(len(post.calls), 1)
+
+    def test_search_429_but_plain_works_is_refusal(self):
+        quota = (429, json.dumps({"error": {"code": 429, "message": "You exceeded your current quota, please check your plan and billing details."}}))
+        post = FakePost(quota, quota, quota, quota, ok("plain works"))
+        with self.assertRaises(SearchRefused):
+            Gemini("k", post=post, sleep=lambda s: None).ask("s", "p", search=True)
+        self.assertNotIn("tools", post.calls[-1][2])
+
+    def test_429_retried_after_wait(self):
+        waits = []
+        post = FakePost((429, "busy"), ok("sau khi chờ"))
+        a = Gemini("k", post=post, sleep=waits.append).ask("s", "p")
+        self.assertEqual(a.text, "sau khi chờ")
+        self.assertEqual(len(waits), 1)
+        self.assertIn("gemini-3.1-flash-lite", post.calls[1][0])
 
     def test_empty_reply_is_error(self):
         post = FakePost((200, json.dumps({"candidates": []})), (200, json.dumps({"candidates": []})))
