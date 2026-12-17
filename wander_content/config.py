@@ -29,6 +29,12 @@ TODO_GROUPS = ["papers", "luggage", "booking", "other"]
 # Rough box around Vietnam (same as PlaceDiscovery.inVietnam).
 VN_BOX = (8.0, 23.6, 102.0, 110.0)  # lat min, lat max, lng min, lng max
 RADIUS_KM = 60
+# Destinations that are a region, not a town: Hà Giang's loop runs to Lũng Cú.
+RADIUS_OVERRIDES = {"hagiang": 130}
+
+
+def radius_km(dest_id: str) -> float:
+    return RADIUS_OVERRIDES.get(dest_id, RADIUS_KM)
 
 GEMINI_MODEL = "gemini-3.1-flash-lite"
 GEMINI_BACKUP_MODEL = "gemini-3.5-flash-lite"
