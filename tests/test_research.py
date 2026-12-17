@@ -63,7 +63,7 @@ class FakePinner:
     def __init__(self, move_old=False):
         self.n, self.move_old = 0, move_old
 
-    def pin(self, name, address, dest, kind="sight"):
+    def pin(self, name, address, dest, kind="sight", strict=False):
         if "Không Có Thật" in name:
             return None
         if name == "Mộc Châu":
@@ -96,6 +96,33 @@ class ResearchTest(unittest.TestCase):
     def test_old_pin_moved_when_far_off(self):
         s = research.research("dalat", BASE, FakeGemini(), FakePinner(move_old=True))
         self.assertIn("dalat-banh-can-nha-chung", s.moved)
+
+    def test_two_places_on_one_pin_keeps_first(self):
+        class SamePin(FakePinner):
+            def pin(self, name, address, dest, kind="sight", strict=False):
+                if name in ("Khách Sạn Một", "Nhà Nghỉ Hai"):
+                    return Hit(11.95, 108.45, name)
+                return super().pin(name, address, dest, kind, strict)
+
+        s = research.research("dalat", BASE, FakeGemini(), SamePin())
+        names = [p["name"] for p in s.places]
+        self.assertIn("Khách Sạn Một", names)
+        self.assertNotIn("Nhà Nghỉ Hai", names)
+        self.assertTrue(any("Nhà Nghỉ Hai" in line and "trùng vị trí" in line for line in s.report))
+
+    def test_old_pin_move_is_strict_and_near(self):
+        seen = []
+
+        class Spy(FakePinner):
+            def pin(self, name, address, dest, kind="sight", strict=False):
+                if name == "Bánh căn Nhà Chung":
+                    seen.append(strict)
+                    return Hit(11.99, 108.60, name)  # ~16 km away: too far to trust
+                return super().pin(name, address, dest, kind, strict)
+
+        s = research.research("dalat", BASE, FakeGemini(), Spy())
+        self.assertEqual(seen, [True])
+        self.assertNotIn("dalat-banh-can-nha-chung", s.moved)
 
     def test_new_destination(self):
         s = research.research("Mộc Châu", BASE, FakeGemini(), FakePinner())

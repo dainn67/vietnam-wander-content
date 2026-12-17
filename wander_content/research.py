@@ -11,7 +11,9 @@ from .text import similar_names, strip_accents
 GROUPS = {"food": (15, 25), "sight": (15, 25), "stay": (6, 10), "transport": (4, 6)}
 GROUP_LABEL = {"food": "quán ăn, món đặc sản, cà phê", "sight": "điểm tham quan, check-in, trải nghiệm",
                "stay": "khách sạn, homestay, resort", "transport": "cách đi tới và đi lại (bến xe, ga, sân bay, thuê xe)"}
-MOVE_KM = 0.5
+MOVE_KM = 0.5       # an existing pin further off than this gets corrected
+MAX_MOVE_KM = 10.0  # ...but a "correction" this large is more likely a wrong match
+SAME_PIN_KM = 0.015
 
 SYSTEM = """Bạn là chuyên gia du lịch Việt Nam, viết cho người Việt đi du lịch trong nước.
 Chỉ nêu nơi có thật, đang hoạt động, đúng địa chỉ. Không bịa. Không chép nguyên văn từ blog hay review: viết bằng lời của bạn.
@@ -155,6 +157,11 @@ def research(target: str, c: Catalog, gemini, pinner, search: bool = True) -> St
             if hit is None:
                 dropped.append(f"{p['name']} — {p.get('address') or 'không có địa chỉ'}")
                 continue
+            twin = next((q for q in places if haversine_km(q["lat"], q["lng"], hit.lat, hit.lng) < SAME_PIN_KM
+                         and not similar_names(q["name"], p["name"])), None)
+            if twin:
+                dropped.append(f"{p['name']} (trùng vị trí với {twin['name']}, có thể tra nhầm)")
+                continue
             p["lat"], p["lng"] = round(hit.lat, 6), round(hit.lng, 6)
             if sources:
                 p["sources"] = sources[:5]
@@ -165,9 +172,10 @@ def research(target: str, c: Catalog, gemini, pinner, search: bool = True) -> St
     for o in old:
         if any(p["type"] == o["type"] and similar_names(p["name"], o["name"]) for p in places):
             continue
-        hit = pinner.pin(o["name"], "", dest, kind=o["type"])
-        if hit and haversine_km(hit.lat, hit.lng, o["lat"], o["lng"]) > MOVE_KM:
+        hit = pinner.pin(o["name"], "", dest, kind=o["type"], strict=True)
+        if hit and MOVE_KM < haversine_km(hit.lat, hit.lng, o["lat"], o["lng"]) <= MAX_MOVE_KM:
             moved[o["id"]] = [round(hit.lat, 6), round(hit.lng, 6)]
+            report.append(f"- Dời vị trí {o['name']}: khớp \"{hit.label[:80]}\"")
 
     for t in config.TYPES:
         have = sum(1 for p in places if p["type"] == t) + sum(1 for o in old if o["type"] == t)

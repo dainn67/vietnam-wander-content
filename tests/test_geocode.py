@@ -41,6 +41,23 @@ class AcceptTest(unittest.TestCase):
         self.assertFalse(accept(Hit(13.75, 100.5, "Bánh căn Nhà Chung"), "Bánh căn Nhà Chung", DALAT, kind="transport"))
 
 
+class StricterMatchTest(unittest.TestCase):
+    def test_generic_travel_words_do_not_match(self):
+        hit = Hit(11.944, 108.4236, "Ana Mandara Villas Dalat Resort, Lê Lai")
+        self.assertFalse(accept(hit, "Dalat Edensee Lake Resort", DALAT))
+        self.assertTrue(accept(hit, "Ana Mandara Villas Dalat", DALAT))
+
+    def test_destination_name_joined_does_not_match(self):
+        self.assertFalse(accept(Hit(11.94, 108.44, "Dalat Wonder Resort"), "Dalat Palace", DALAT))
+
+    def test_half_of_own_words_needed(self):
+        self.assertFalse(accept(Hit(11.94, 108.44, "Quán Hoàng Lan"), "Bánh mì Hoàng Diệu Tâm", DALAT))
+
+    def test_strict_needs_every_word(self):
+        self.assertFalse(accept(Hit(11.93, 108.49, "Palace Hotel, Trại Mát"), "Khách sạn Dalat Palace", DALAT, strict=True))
+        self.assertTrue(accept(Hit(11.9368, 108.4384, "Dalat Palace Heritage Hotel"), "Khách sạn Dalat Palace", DALAT, strict=True))
+
+
 class PinnerTest(unittest.TestCase):
     def test_falls_back_to_nominatim(self):
         mt = FakeService([Hit(21.0, 105.8, "Somewhere in Hà Nội")])
