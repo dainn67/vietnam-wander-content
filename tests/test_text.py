@@ -24,6 +24,20 @@ class TextTest(unittest.TestCase):
     def test_similar_needs_real_words(self):
         self.assertFalse(similar_names("Quán phở", "Quán bún"))
 
+    def test_destination_words_alone_do_not_make_a_match(self):
+        dest = {"nha", "trang"}
+        self.assertFalse(similar_names("Cáp treo Vinpearl Nha Trang", "Ga Nha Trang", ignore=dest))
+        self.assertFalse(similar_names("Chợ Đà Lạt", "Ga Đà Lạt", ignore={"da", "lat"}))
+        self.assertFalse(similar_names("Chợ Đà Lạt", "Chợ đêm Đà Lạt", ignore={"da", "lat"}))
+        self.assertFalse(similar_names("Chợ Hội An", "Chùa Cầu Hội An", ignore={"hoi", "an"}))
+
+    def test_short_words_tell_places_apart(self):
+        self.assertFalse(similar_names("Hồ Xuân Hương", "Đồi Xuân Hương"))
+
+    def test_same_place_still_matches(self):
+        self.assertTrue(similar_names("Quán bánh căn Nhà Chung", "Bánh căn Nhà Chung", ignore={"da", "lat"}))
+        self.assertTrue(similar_names("Lẩu gà lá é Tao Ngộ", "Quán Lẩu gà lá é Tao Ngộ"))
+
     def test_key_words_drop_generic(self):
         self.assertEqual(key_words("Quán bánh căn Nhà Chung"), {"can", "chung"})
 

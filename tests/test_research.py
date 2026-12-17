@@ -159,6 +159,20 @@ class BuildTest(unittest.TestCase):
             self.assertTrue((out / "hue.json").exists())
             self.assertTrue((out / "report.md").exists())
 
+    def test_unexpected_answer_shape_skips_only_that_destination(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d)
+
+            def run(t):
+                if t == "hue":
+                    raise TypeError("'NoneType' object is not subscriptable")
+                return Staged(destination={"id": t})
+
+            code = research.build(["hue", "hoian"], catalog=BASE, out_dir=out, force=False, run=run)
+            self.assertEqual(code, 0)
+            self.assertTrue((out / "hoian.json").exists())
+            self.assertIn("Lỗi", (out / "report.md").read_text(encoding="utf-8"))
+
     def test_build_stops_on_search_refused_without_writing(self):
         with tempfile.TemporaryDirectory() as d:
             out = Path(d)

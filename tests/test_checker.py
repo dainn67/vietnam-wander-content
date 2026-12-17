@@ -116,6 +116,10 @@ class CheckerTest(unittest.TestCase):
         place(self.new, "dalat-banh-can-nha-chung")["description"] = "x" * 300
         self.assertError("description", {"dalat-banh-can-nha-chung"})
 
+    def test_best_months_bool_rejected(self):
+        self.new.destination("dalat")["bestMonths"] = [True, 12]
+        self.assertError("bestMonths")
+
     def test_rating_out_of_range(self):
         place(self.new, "dalat-banh-can-nha-chung")["rating"] = 6
         self.assertError("rating")

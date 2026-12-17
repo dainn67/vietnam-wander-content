@@ -3,7 +3,7 @@ import json
 from dataclasses import asdict, dataclass, field
 
 from .catalog_io import Catalog
-from .text import similar_names, slug
+from .text import similar_names, slug, town_words
 
 # Fields of a place the merge never takes from research for a matched place.
 KEEP_ON_MATCH = ("id", "destinationId", "name")
@@ -37,7 +37,7 @@ def dest_id_for(name: str) -> str:
     return slug(name).replace("-", "")
 
 
-def _dedupe(places: list) -> tuple[list, dict]:
+def _dedupe(places: list, ignore: set[str]) -> tuple[list, dict]:
     """Drops near-identical staged places (same type), keeping the higher rating.
 
     Returns the kept places and a map from old index to new index.
@@ -46,7 +46,7 @@ def _dedupe(places: list) -> tuple[list, dict]:
     where: dict[int, int] = {}
     for i, p in enumerate(places):
         twin = next((k for k, q in enumerate(kept)
-                     if q["type"] == p["type"] and similar_names(q["name"], p["name"])), None)
+                     if q["type"] == p["type"] and similar_names(q["name"], p["name"], ignore)), None)
         if twin is None:
             where[i] = len(kept)
             kept.append(p)
@@ -85,13 +85,14 @@ def merge(c: Catalog, s: Staged, today: str) -> tuple[Catalog, set[str]]:
         new.prep_todos[did] = list(s.prep_todos)
     changed.add(did)
 
+    town = town_words(new.destination(did)["name"])
     taken = {p["id"] for p in new.places}
     old_here = [p for p in new.places if p["destinationId"] == did]
-    staged, where = _dedupe(s.places)
+    staged, where = _dedupe(s.places, town)
     final_ids: list[str] = []
     for p in staged:
         match = next((o for o in old_here
-                      if o["type"] == p["type"] and similar_names(o["name"], p["name"])), None)
+                      if o["type"] == p["type"] and similar_names(o["name"], p["name"], town)), None)
         if match:
             for k, v in p.items():
                 if k not in KEEP_ON_MATCH:
@@ -124,8 +125,13 @@ def merge(c: Catalog, s: Staged, today: str) -> tuple[Catalog, set[str]]:
 
     for t in s.templates:
         tid = f"{did}-{t['days']}d"
-        rec = {"id": tid, "destinationId": did, "days": t["days"],
-               "dayPlaceIds": [[resolve(r) for r in day] for day in t["dayPlaceIds"]],
+        seen: set[str] = set()
+        days = []
+        for day in t["dayPlaceIds"]:
+            # "#n" and an old id can name the same place once resolved: keep the first.
+            ids = [i for i in (resolve(r) for r in day) if not (i in seen or seen.add(i))]
+            days.append(ids)
+        rec = {"id": tid, "destinationId": did, "days": t["days"], "dayPlaceIds": days,
                "updatedAt": today}
         new.templates = [x for x in new.templates if x["id"] != tid] + [rec]
         changed.add(tid)

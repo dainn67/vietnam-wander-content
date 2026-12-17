@@ -6,7 +6,7 @@ from . import config, shape
 from .catalog_io import Catalog, haversine_km
 from .gemini import GeminiError, SearchRefused
 from .merge import Staged, dest_id_for
-from .text import similar_names, strip_accents
+from .text import similar_names, strip_accents, town_words
 
 GROUPS = {"food": (15, 25), "sight": (15, 25), "stay": (6, 10), "transport": (4, 6)}
 GROUP_LABEL = {"food": "quán ăn, món đặc sản, cà phê", "sight": "điểm tham quan, check-in, trải nghiệm",
@@ -18,6 +18,10 @@ SAME_PIN_KM = 0.015
 SYSTEM = """Bạn là chuyên gia du lịch Việt Nam, viết cho người Việt đi du lịch trong nước.
 Chỉ nêu nơi có thật, đang hoạt động, đúng địa chỉ. Không bịa. Không chép nguyên văn từ blog hay review: viết bằng lời của bạn.
 Giá tính bằng VND cho một người. Trả lời bằng tiếng Việt."""
+
+
+def _months(v) -> list[int]:
+    return sorted({m for m in v or [] if type(m) is int and 1 <= m <= 12})
 
 
 def fit_description(s: str) -> str | None:
@@ -103,7 +107,7 @@ def research(target: str, c: Catalog, gemini, pinner, search: bool = True) -> St
             "lat": round(hit.lat, 6), "lng": round(hit.lng, 6),
             "image": f"images/places/{photo}.jpg",
             "intro": " ".join((info.get("intro") or "").split()),
-            "bestMonths": sorted({m for m in info.get("bestMonths") or [] if isinstance(m, int) and 1 <= m <= 12}),
+            "bestMonths": _months(info.get("bestMonths")),
             "tags": [t for t in info.get("tags") or [] if t in config.TAGS][:3],
             "aliases": list(dict.fromkeys(aliases)),
         }
@@ -117,7 +121,7 @@ def research(target: str, c: Catalog, gemini, pinner, search: bool = True) -> St
         if info.get("found") is not False:
             if info.get("intro"):
                 staged_dest["intro"] = " ".join(info["intro"].split())
-            months = sorted({m for m in info.get("bestMonths") or [] if isinstance(m, int) and 1 <= m <= 12})
+            months = _months(info.get("bestMonths"))
             if months:
                 staged_dest["bestMonths"] = months
             tags = [t for t in info.get("tags") or [] if t in config.TAGS][:3]
@@ -129,6 +133,7 @@ def research(target: str, c: Catalog, gemini, pinner, search: bool = True) -> St
     if not search:
         report.append("- Chế độ: không dùng Google Search (chỉ kiến thức của Gemini, vị trí vẫn tra bản đồ)")
 
+    town = town_words(dest["name"])
     places: list[dict] = []
     dropped: list[str] = []
     for group, (lo, hi) in GROUPS.items():
@@ -158,7 +163,7 @@ def research(target: str, c: Catalog, gemini, pinner, search: bool = True) -> St
                 dropped.append(f"{p['name']} — {p.get('address') or 'không có địa chỉ'}")
                 continue
             twin = next((q for q in places if haversine_km(q["lat"], q["lng"], hit.lat, hit.lng) < SAME_PIN_KM
-                         and not similar_names(q["name"], p["name"])), None)
+                         and not similar_names(q["name"], p["name"], town)), None)
             if twin:
                 dropped.append(f"{p['name']} (trùng vị trí với {twin['name']}, có thể tra nhầm)")
                 continue
@@ -170,7 +175,7 @@ def research(target: str, c: Catalog, gemini, pinner, search: bool = True) -> St
     old = c.places_in(dest["id"])
     moved: dict[str, list] = {}
     for o in old:
-        if any(p["type"] == o["type"] and similar_names(p["name"], o["name"]) for p in places):
+        if any(p["type"] == o["type"] and similar_names(p["name"], o["name"], town) for p in places):
             continue
         hit = pinner.pin(o["name"], "", dest, kind=o["type"], strict=True)
         if hit and MOVE_KM < haversine_km(hit.lat, hit.lng, o["lat"], o["lng"]) <= MAX_MOVE_KM:
@@ -250,7 +255,7 @@ def build(targets: list[str], *, catalog: Catalog, out_dir: Path, force: bool, r
         except SearchRefused as e:
             print(e)
             return 1
-        except (GeminiError, OSError, ValueError) as e:
+        except (GeminiError, OSError, ValueError, TypeError, KeyError, AttributeError) as e:
             lines = [f"## {target}", f"- Lỗi: {str(e)[:300]}"]
             s = None
         else:

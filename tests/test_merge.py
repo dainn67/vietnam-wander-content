@@ -122,7 +122,29 @@ class MergeTest(unittest.TestCase):
         new, _ = merge(self.c, s, TODAY)
         t = next(t for t in new.templates if t["id"] == "dalat-2d")
         winner = next(p["id"] for p in new.places if "Tao Ngộ" in p["name"])
-        self.assertEqual(t["dayPlaceIds"], [[winner], [winner]])
+        self.assertEqual(t["dayPlaceIds"], [[winner], []])  # the repeat is dropped
+
+    def test_station_does_not_take_over_cable_car(self):
+        c = BASE.copy()
+        nt = c.destination("nhatrang")
+        ga = {**food("Ga Nha Trang", lat=12.2481, lng=109.1848), "type": "transport",
+              "tiktokQuery": "Ga Nha Trang"}
+        s = Staged(destination={"id": "nhatrang"}, places=[ga])
+        new, _ = merge(c, s, TODAY)
+        cable = next(p for p in new.places if p["id"] == "nhatrang-cap-treo-vinpearl")
+        old_cable = next(p for p in c.places if p["id"] == "nhatrang-cap-treo-vinpearl")
+        self.assertEqual((cable["lat"], cable["lng"]), (old_cable["lat"], old_cable["lng"]))
+        station = next(p for p in new.places if p["id"] == "nhatrang-ga-nha-trang")
+        self.assertEqual(station["lat"], 12.2481)
+
+    def test_template_repeat_after_resolving_is_removed(self):
+        s = staged_dalat([food("Bánh căn Nhà Chung"), food("Quán Hai", lat=11.951)],
+                         [{"days": 2, "dayPlaceIds": [["#0", "dalat-ho-xuan-huong"], ["dalat-banh-can-nha-chung", "#1"]]}])
+        new, _ = merge(self.c, s, TODAY)
+        t = next(t for t in new.templates if t["id"] == "dalat-2d")
+        flat = [i for day in t["dayPlaceIds"] for i in day]
+        self.assertEqual(len(flat), len(set(flat)))
+        self.assertEqual(t["dayPlaceIds"][1], ["dalat-quan-hai"])
 
     def test_staged_round_trip(self):
         s = staged_dalat([food("Quán Mới")])

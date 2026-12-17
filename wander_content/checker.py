@@ -6,7 +6,7 @@ from pathlib import Path
 
 from . import config
 from .catalog_io import Catalog, haversine_km
-from .text import similar_names
+from .text import similar_names, town_words
 
 ID_RE = re.compile(r"^[a-z0-9-]{3,80}$")
 EMOJI_RE = re.compile(f"[{chr(0x1F000)}-{chr(0x1FAFF)}{chr(0x2600)}-{chr(0x27BF)}]")
@@ -103,7 +103,8 @@ def check(new: Catalog, old: Catalog, changed_ids: set[str],
         if not config.in_vietnam(d["lat"], d["lng"]):
             err(f"{did}: centre outside Vietnam")
         months = d["bestMonths"]
-        if any(not isinstance(m, int) or not 1 <= m <= 12 for m in months) or len(set(months)) != len(months):
+        if any(isinstance(m, bool) or not isinstance(m, int) or not 1 <= m <= 12 for m in months) \
+                or len(set(months)) != len(months):
             err(f"{did}: bestMonths must be 1-12 without repeats")
         bad_tags = [t for t in d["tags"] if t not in config.TAGS]
         if bad_tags:
@@ -165,9 +166,10 @@ def check(new: Catalog, old: Catalog, changed_ids: set[str],
     for p in places.values():
         by_dest.setdefault(p["destinationId"], []).append(p)
     for did, ps in by_dest.items():
+        town = town_words(dests[did]["name"]) if did in dests else set()
         for i, a in enumerate(ps):
             for b in ps[i + 1:]:
-                if haversine_km(a["lat"], a["lng"], b["lat"], b["lng"]) < 0.03 and similar_names(a["name"], b["name"]):
+                if haversine_km(a["lat"], a["lng"], b["lat"], b["lng"]) < 0.03 and similar_names(a["name"], b["name"], town):
                     err(f"{b['id']}: duplicate of {a['id']} (within 30 m, same name)")
 
     # Every destination needs enough of each kind for the app's planner.
