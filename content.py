@@ -27,6 +27,43 @@ def cmd_build(args) -> int:
                  run=lambda t: research(t, catalog, gemini, pinner, search=not args.no_search))
 
 
+def _print_result(r) -> None:
+    for w in r.warnings:
+        print(f"cảnh báo: {w}")
+    for e in r.errors:
+        print(f"LỖI: {e}")
+    print(f"{len(r.errors)} lỗi, {len(r.warnings)} cảnh báo")
+
+
+def _today() -> str:
+    from datetime import date
+    return date.today().isoformat()
+
+
+def cmd_trends(args) -> int:
+    import json
+    from wander_content.importer import merged
+    from wander_content.trends import build_trends
+    _, catalog, _ = merged(config.MOCK_DIR, config.OUT_DIR, _today())
+    gemini, _ = _services(args)
+    trends = build_trends(catalog, gemini, search=not args.no_search)
+    config.OUT_DIR.mkdir(parents=True, exist_ok=True)
+    (config.OUT_DIR / "trends.json").write_text(json.dumps(trends, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Đã ghi out/trends.json (12 tháng, {gemini.searches} lượt tìm Google)")
+    return 0
+
+
+def cmd_check(args, write: bool) -> int:
+    from wander_content.importer import import_all
+    r = import_all(config.MOCK_DIR, config.OUT_DIR, _today(), write=write)
+    _print_result(r)
+    if not r.ok:
+        print("Không ghi gì vào app." if write else "Sửa lỗi trước khi import.")
+        return 1
+    print(f"Đã ghi vào {config.MOCK_DIR}" if write else "Ổn, có thể import.")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="content.py", description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -43,8 +80,9 @@ def main(argv: list[str] | None = None) -> int:
     args = p.parse_args(argv)
     if args.cmd == "build":
         return cmd_build(args)
-    print(f"{args.cmd}: not implemented yet", file=sys.stderr)
-    return 2
+    if args.cmd == "trends":
+        return cmd_trends(args)
+    return cmd_check(args, write=args.cmd == "import")
 
 
 if __name__ == "__main__":
