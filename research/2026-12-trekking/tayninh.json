@@ -1,0 +1,405 @@
+{
+ "destination": {
+  "name": "Tây Ninh",
+  "province": "Tây Ninh",
+  "region": "Miền Nam",
+  "pin": {
+   "lat": 11.34,
+   "lng": 106.15,
+   "source": "OpenStreetMap"
+  },
+  "intro": "Gần Sài Gòn, có núi Bà Đen cao nhất Nam Bộ: cung trekking cho người mới, kết hợp viếng Tòa Thánh Cao Đài và ăn đặc sản.",
+  "bestMonths": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "tags": [
+   "núi",
+   "văn hoá",
+   "phượt"
+  ],
+  "photo": "pagoda",
+  "suggestedDays": 2,
+  "aliases": [
+   "tay ninh",
+   "nui ba den",
+   "núi bà đen"
+  ]
+ },
+ "places": [
+  {
+   "type": "food",
+   "name": "Nhà Hàng Sinh Thái Lạc Viên",
+   "pin": {
+    "lat": 11.31865,
+    "lng": 106.13089,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "ẩm thực"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 150000,
+   "photo": "lau",
+   "description": "Nhà hàng sân vườn trong thành phố, hợp nhóm đông ăn tối sau khi leo núi; nên thử bò tơ và bánh tráng cuốn."
+  },
+  {
+   "type": "food",
+   "name": "Quán ăn gia đình Tre Xanh",
+   "pin": {
+    "lat": 11.29898,
+    "lng": 106.10511,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "ẩm thực"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "address": "Đường Nguyễn Trãi, Tây Ninh",
+   "pricePerPerson": 100000,
+   "photo": "com-tam",
+   "description": "Quán cơm gia đình giá vừa phải, món Nam Bộ quen thuộc, tiện ăn trưa trước khi về Sài Gòn."
+  },
+  {
+   "type": "food",
+   "name": "Quán ăn chay Phúc Tâm",
+   "pin": {
+    "lat": 11.31331,
+    "lng": 106.13166,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "ẩm thực",
+    "văn hoá"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 50000,
+   "photo": "com-tam",
+   "description": "Quán chay gần Tòa Thánh, nhiều người ghé sau khi viếng chùa; món đơn giản, giá mềm."
+  },
+  {
+   "type": "food",
+   "name": "Nhà hàng Thu Thảo",
+   "pin": {
+    "lat": 11.30851,
+    "lng": 106.13285,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "ẩm thực"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 120000,
+   "photo": "lau",
+   "description": "Quán ăn gần khu Tòa Thánh, gọi món nhanh cho nhóm, hợp bữa trưa trước khi lên núi Bà Đen."
+  },
+  {
+   "type": "food",
+   "name": "Xiên que phố",
+   "pin": {
+    "lat": 11.30337,
+    "lng": 106.11755,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "ẩm thực",
+    "chill"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "address": "Đường Nguyễn Văn Rốp, Tây Ninh",
+   "pricePerPerson": 60000,
+   "photo": "nem-nuong",
+   "description": "Quán xiên nướng buổi tối của dân địa phương, ngồi lai rai với bạn bè sau một ngày leo núi mệt."
+  },
+  {
+   "type": "sight",
+   "name": "Núi Bà Đen",
+   "pin": {
+    "lat": 11.37538,
+    "lng": 106.18067,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "núi",
+    "phượt"
+   ],
+   "outdoor": true,
+   "hours": "Cả ngày",
+   "pricePerPerson": 0,
+   "photo": "mountain-pass",
+   "description": "Ngọn núi cao nhất Nam Bộ; đường cột điện có lối mòn, hợp người mới, nên đi từ 5-6 giờ sáng để tránh nắng."
+  },
+  {
+   "type": "sight",
+   "name": "Núi Phụng",
+   "pin": {
+    "lat": 11.4032,
+    "lng": 106.1607,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "núi",
+    "phượt"
+   ],
+   "outdoor": true,
+   "hours": "Cả ngày",
+   "pricePerPerson": 0,
+   "photo": "mountain-pass",
+   "description": "Ngọn núi kề núi Bà, cung leo hoang sơ và khó hơn, cần người dẫn đường; ngắm toàn cảnh đồng bằng Tây Ninh."
+  },
+  {
+   "type": "sight",
+   "name": "Chùa Hang",
+   "pin": {
+    "lat": 11.3747,
+    "lng": 106.1779,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "văn hoá"
+   ],
+   "outdoor": false,
+   "hours": "Cả ngày",
+   "pricePerPerson": 0,
+   "photo": "pagoda",
+   "description": "Ngôi chùa nép trong hang đá dưới chân núi Bà Đen, điểm dừng mát mẻ khi bắt đầu hoặc kết thúc cung leo."
+  },
+  {
+   "type": "sight",
+   "name": "Động Thanh Long",
+   "pin": {
+    "lat": 11.37583,
+    "lng": 106.1807,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "văn hoá"
+   ],
+   "outdoor": false,
+   "hours": "Cả ngày",
+   "pricePerPerson": 0,
+   "photo": "cave",
+   "description": "Hang động nhỏ trong quần thể chùa trên núi Bà, vừa viếng cảnh vừa nghỉ chân giữa đường leo."
+  },
+  {
+   "type": "sight",
+   "name": "Tòa Thánh Tây Ninh",
+   "pin": {
+    "lat": 11.30389,
+    "lng": 106.1295,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "văn hoá"
+   ],
+   "outdoor": false,
+   "hours": "Cả ngày",
+   "pricePerPerson": 0,
+   "photo": "citadel",
+   "description": "Trung tâm đạo Cao Đài với kiến trúc nhiều màu sắc; ăn mặc kín đáo, có thể xem lễ cúng vào buổi trưa."
+  },
+  {
+   "type": "stay",
+   "name": "Nhat Quy Hotel",
+   "pin": {
+    "lat": 11.31791,
+    "lng": 106.09866,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 250000,
+   "photo": "hotel",
+   "description": "Khách sạn bình dân trong thành phố, gần bến xe, tiện ngủ lại một đêm để sáng sớm lên núi Bà."
+  },
+  {
+   "type": "stay",
+   "name": "Viet Phuong Hotel",
+   "pin": {
+    "lat": 11.31521,
+    "lng": 106.098,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 250000,
+   "photo": "hotel",
+   "description": "Khách sạn nhỏ gần bến xe Tây Ninh, phòng cơ bản sạch sẽ, hợp nhóm bạn đi tiết kiệm."
+  },
+  {
+   "type": "stay",
+   "name": "Nhà Nghỉ Hiểu My",
+   "pin": {
+    "lat": 11.30686,
+    "lng": 106.1312,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 150000,
+   "photo": "hostel",
+   "description": "Nhà nghỉ gần Tòa Thánh, giá rẻ, đủ để nghỉ một đêm giữa hai ngày leo núi và tham quan."
+  },
+  {
+   "type": "transport",
+   "name": "Bến xe Tây Ninh",
+   "pin": {
+    "lat": 11.31023,
+    "lng": 106.08778,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "phượt"
+   ],
+   "outdoor": false,
+   "hours": "Nhiều chuyến mỗi ngày",
+   "pricePerPerson": 100000,
+   "photo": "bus",
+   "description": "Xe khách từ Sài Gòn tới đây khoảng 2-3 giờ; từ bến đi taxi hoặc xe buýt ra chân núi Bà Đen."
+  },
+  {
+   "type": "transport",
+   "name": "Cáp treo Núi Bà Đen",
+   "pin": {
+    "lat": 11.3704,
+    "lng": 106.181,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "núi"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 300000,
+   "photo": "cable-car",
+   "description": "Cáp treo lên đỉnh và lưng chừng núi Bà; đi lên bằng cáp, đi bộ xuống là lựa chọn nhẹ hơn cho người mới."
+  }
+ ],
+ "templates": [
+  {
+   "days": 2,
+   "dayPlaces": [
+    [
+     "Núi Bà Đen",
+     "Chùa Hang",
+     "Nhà hàng Thu Thảo"
+    ],
+    [
+     "Tòa Thánh Tây Ninh",
+     "Quán ăn chay Phúc Tâm",
+     "Xiên que phố"
+    ]
+   ]
+  },
+  {
+   "days": 3,
+   "dayPlaces": [
+    [
+     "Tòa Thánh Tây Ninh",
+     "Quán ăn chay Phúc Tâm"
+    ],
+    [
+     "Núi Bà Đen",
+     "Động Thanh Long",
+     "Nhà Hàng Sinh Thái Lạc Viên"
+    ],
+    [
+     "Chùa Hang",
+     "Quán ăn gia đình Tre Xanh"
+    ]
+   ]
+  },
+  {
+   "days": 4,
+   "dayPlaces": [
+    [
+     "Tòa Thánh Tây Ninh",
+     "Quán ăn chay Phúc Tâm"
+    ],
+    [
+     "Núi Bà Đen",
+     "Chùa Hang",
+     "Nhà hàng Thu Thảo"
+    ],
+    [
+     "Núi Phụng",
+     "Xiên que phố"
+    ],
+    [
+     "Động Thanh Long",
+     "Nhà Hàng Sinh Thái Lạc Viên"
+    ]
+   ]
+  }
+ ],
+ "prepTodos": [
+  {
+   "group": "luggage",
+   "title": "Giày bám, 2 lít nước, mũ và kem chống nắng"
+  },
+  {
+   "group": "other",
+   "title": "Xuất phát leo núi trước 6 giờ sáng"
+  },
+  {
+   "group": "luggage",
+   "title": "Đồ kín đáo khi viếng Tòa Thánh"
+  }
+ ]
+}

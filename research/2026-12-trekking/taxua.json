@@ -1,0 +1,372 @@
+{
+ "destination": {
+  "name": "Tà Xùa",
+  "province": "Sơn La",
+  "region": "Miền Bắc",
+  "pin": {
+   "lat": 21.3,
+   "lng": 104.435,
+   "source": "OpenStreetMap"
+  },
+  "intro": "Xã vùng cao ở Bắc Yên, Sơn La, nổi tiếng săn mây và trekking sống lưng khủng long, được giới trẻ săn lùng mỗi mùa đông.",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "tags": [
+   "núi",
+   "phượt"
+  ],
+  "photo": "mountain-pass",
+  "suggestedDays": 2,
+  "aliases": [
+   "ta xua",
+   "tà xùa sơn la",
+   "song lung khung long"
+  ]
+ },
+ "places": [
+  {
+   "type": "food",
+   "name": "Ruộng Cafe Tà Xùa",
+   "pin": {
+    "lat": 21.30503,
+    "lng": 104.42847,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "chill",
+    "núi"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 50000,
+   "photo": "ca-phe-trung",
+   "description": "Quán cà phê nhìn ra thung lũng và ruộng bậc thang, chỗ ngồi hóng mây buổi sáng rồi nghỉ chân sau khi trekking."
+  },
+  {
+   "type": "food",
+   "name": "Tiệm Cà Phê Mị Ơi",
+   "pin": {
+    "lat": 21.2882,
+    "lng": 104.41564,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "chill"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "address": "Đường tỉnh 112, Tà Xùa",
+   "pricePerPerson": 45000,
+   "photo": "ca-phe-trung",
+   "description": "Tiệm cà phê nhỏ bên đường tỉnh 112, ghé uống ly cà phê nóng, ăn nhẹ khi trời lạnh trước lúc lên điểm săn mây."
+  },
+  {
+   "type": "food",
+   "name": "Thào Coffee Tà Xùa",
+   "pin": {
+    "lat": 21.27789,
+    "lng": 104.43312,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "chill"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 45000,
+   "photo": "ca-phe-trung",
+   "description": "Quán cà phê gần khu Thiên Đường Mây, tiện ghé sưởi ấm và ngồi chờ mây lên vào sáng sớm mùa đông."
+  },
+  {
+   "type": "food",
+   "name": "Ta Sua's Stories - Coffee and Workshop",
+   "pin": {
+    "lat": 21.30859,
+    "lng": 104.43019,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "chill",
+    "văn hoá"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 60000,
+   "photo": "ca-phe-trung",
+   "description": "Quán cà phê kiêm workshop giữa trung tâm xã, chỗ hẹn gặp nhóm trekking, uống trà shan tuyết và nghe chuyện bản làng."
+  },
+  {
+   "type": "sight",
+   "name": "Thiên Đường Mây Tà Xùa",
+   "pin": {
+    "lat": 21.27999,
+    "lng": 104.43239,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "núi",
+    "phượt"
+   ],
+   "outdoor": true,
+   "hours": "Cả ngày",
+   "address": "Đường tỉnh 112, xã Tà Xùa",
+   "pricePerPerson": 30000,
+   "photo": "mountain-pass",
+   "description": "Điểm ngắm biển mây nổi tiếng nhất Tà Xùa; mùa đông nên có mặt trước bình minh để thấy mây phủ kín thung lũng."
+  },
+  {
+   "type": "sight",
+   "name": "Cây cô đơn Tà Xùa",
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "núi",
+    "phượt"
+   ],
+   "outdoor": true,
+   "hours": "Cả ngày",
+   "pricePerPerson": 0,
+   "photo": "mountain-pass",
+   "description": "Cái cây đứng một mình trên sườn đồi, góc chụp quen thuộc của dân phượt khi mây tràn qua các dãy núi phía sau."
+  },
+  {
+   "type": "sight",
+   "name": "Mâm xôi Xím Vàng",
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "núi",
+    "văn hoá"
+   ],
+   "outdoor": true,
+   "hours": "Cả ngày",
+   "pricePerPerson": 0,
+   "photo": "rice-terrace",
+   "description": "Ruộng bậc thang hình vòng tròn như mâm xôi ở bản Xím Vàng, gần Tà Xùa; ghé trên đường đi hoặc về."
+  },
+  {
+   "type": "sight",
+   "name": "Núi Phu Chiêm Ban",
+   "pin": {
+    "lat": 21.35447,
+    "lng": 104.42998,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "núi",
+    "phượt"
+   ],
+   "outdoor": true,
+   "hours": "Cả ngày",
+   "pricePerPerson": 0,
+   "photo": "mountain-pass",
+   "description": "Đỉnh núi cao khoảng 2.765 m phía bắc Tà Xùa, cung leo dài và dốc, chỉ nên đi cùng người dẫn đường địa phương."
+  },
+  {
+   "type": "stay",
+   "name": "A Của Homestay Tà Xùa",
+   "pin": {
+    "lat": 21.27781,
+    "lng": 104.43298,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "chill"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "address": "Đường tỉnh 112, Tà Xùa",
+   "pricePerPerson": 300000,
+   "photo": "homestay",
+   "description": "Homestay của người Mông gần điểm Thiên Đường Mây, tiện dậy sớm đi săn mây; phòng đơn giản, ấm áp, có bữa cơm nhà."
+  },
+  {
+   "type": "stay",
+   "name": "Đỉnh Gió Tà Xùa - Homestay, Cafe & More",
+   "pin": {
+    "lat": 21.28848,
+    "lng": 104.41563,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "chill",
+    "núi"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 350000,
+   "photo": "homestay",
+   "description": "Homestay kiêm quán cà phê trên sườn núi, ban đêm ngắm sao, sáng ra mở cửa là thấy mây; nên đặt trước cuối tuần."
+  },
+  {
+   "type": "stay",
+   "name": "Homestay Hàng Đồng Ecolodge",
+   "pin": {
+    "lat": 21.31202,
+    "lng": 104.47817,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "chill"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 400000,
+   "photo": "bungalow",
+   "description": "Nhà nghỉ sinh thái phía khu Háng Đồng, gần cung trekking sống lưng khủng long, hợp nhóm bạn muốn đi bộ sớm."
+  },
+  {
+   "type": "stay",
+   "name": "Khách sạn Sao Mai",
+   "pin": {
+    "lat": 21.24192,
+    "lng": 104.43082,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 250000,
+   "photo": "hotel",
+   "description": "Khách sạn nhỏ dưới thị trấn, lựa chọn tiện nghi hơn homestay cho người không quen ngủ lạnh trên núi cao."
+  },
+  {
+   "type": "transport",
+   "name": "Bến xe Mỹ Đình",
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "phượt"
+   ],
+   "outdoor": false,
+   "hours": "Nhiều chuyến mỗi ngày",
+   "pricePerPerson": 220000,
+   "photo": "bus",
+   "description": "Bắt xe khách Hà Nội đi Bắc Yên, khoảng 5-6 giờ; từ thị trấn Bắc Yên đi xe máy hoặc xe đón lên Tà Xùa."
+  },
+  {
+   "type": "transport",
+   "name": "Bến xe Yên Nghĩa",
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "phượt"
+   ],
+   "outdoor": false,
+   "hours": "Nhiều chuyến mỗi ngày",
+   "pricePerPerson": 220000,
+   "photo": "bus",
+   "description": "Bến xe phía tây Hà Nội, có thêm chuyến đi Sơn La qua Bắc Yên; nên đặt vé trước vào cuối tuần và dịp lễ."
+  }
+ ],
+ "templates": [
+  {
+   "days": 2,
+   "dayPlaces": [
+    [
+     "Ta Sua's Stories - Coffee and Workshop",
+     "Mâm xôi Xím Vàng",
+     "Ruộng Cafe Tà Xùa"
+    ],
+    [
+     "Thiên Đường Mây Tà Xùa",
+     "Thào Coffee Tà Xùa",
+     "Cây cô đơn Tà Xùa"
+    ]
+   ]
+  },
+  {
+   "days": 3,
+   "dayPlaces": [
+    [
+     "Ta Sua's Stories - Coffee and Workshop",
+     "Mâm xôi Xím Vàng"
+    ],
+    [
+     "Thiên Đường Mây Tà Xùa",
+     "Thào Coffee Tà Xùa",
+     "Cây cô đơn Tà Xùa"
+    ],
+    [
+     "Ruộng Cafe Tà Xùa",
+     "Tiệm Cà Phê Mị Ơi"
+    ]
+   ]
+  },
+  {
+   "days": 4,
+   "dayPlaces": [
+    [
+     "Ta Sua's Stories - Coffee and Workshop",
+     "Mâm xôi Xím Vàng"
+    ],
+    [
+     "Thiên Đường Mây Tà Xùa",
+     "Thào Coffee Tà Xùa"
+    ],
+    [
+     "Núi Phu Chiêm Ban",
+     "Ruộng Cafe Tà Xùa"
+    ],
+    [
+     "Cây cô đơn Tà Xùa",
+     "Tiệm Cà Phê Mị Ơi"
+    ]
+   ]
+  }
+ ],
+ "prepTodos": [
+  {
+   "group": "luggage",
+   "title": "Áo khoác dày, găng tay: đêm có thể dưới 5°C"
+  },
+  {
+   "group": "luggage",
+   "title": "Giày trekking đế bám, áo mưa mỏng"
+  },
+  {
+   "group": "booking",
+   "title": "Đặt homestay và vé xe trước cuối tuần"
+  }
+ ]
+}

@@ -1,0 +1,409 @@
+{
+ "destination": {
+  "name": "Pù Luông",
+  "province": "Thanh Hóa",
+  "region": "Miền Bắc",
+  "pin": {
+   "lat": 20.455,
+   "lng": 105.18,
+   "source": "OpenStreetMap"
+  },
+  "intro": "Khu bảo tồn ở Thanh Hóa với bản Thái, ruộng bậc thang và cung trekking qua làng, yên tĩnh hơn Sa Pa, hợp đi cuối tuần.",
+  "bestMonths": [
+   9,
+   10,
+   11,
+   12,
+   3,
+   4
+  ],
+  "tags": [
+   "núi",
+   "chill",
+   "phượt"
+  ],
+  "photo": "rice-terrace",
+  "suggestedDays": 3,
+  "aliases": [
+   "pu luong",
+   "pù luông thanh hóa"
+  ]
+ },
+ "places": [
+  {
+   "type": "food",
+   "name": "Culture Pu Luong",
+   "pin": {
+    "lat": 20.44828,
+    "lng": 105.15554,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "ẩm thực"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 120000,
+   "photo": "com-tam",
+   "description": "Nhà hàng trên trục đường chính qua bản Đôn, hợp ăn trưa sau cung trekking với vịt, gà đồi và rau rừng."
+  },
+  {
+   "type": "food",
+   "name": "NaHa View Restaurant and Homestay",
+   "pin": {
+    "lat": 20.45259,
+    "lng": 105.15804,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "ẩm thực",
+    "chill"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "address": "Thôn Quăn, Pù Luông",
+   "pricePerPerson": 130000,
+   "photo": "com-tam",
+   "description": "Quán ăn kiêm homestay ở thôn Quăn, bàn nhìn ra thung lũng lúa; ăn cơm bản và cá suối sau khi đi bộ."
+  },
+  {
+   "type": "food",
+   "name": "Nhà Hàng Lý Vân 2",
+   "pin": {
+    "lat": 20.46509,
+    "lng": 105.22248,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "ẩm thực"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 120000,
+   "photo": "lau",
+   "description": "Quán ăn ở bản Hiêu, ghé trước hoặc sau khi tắm thác; gọi cơm lam, gà đồi nướng cho cả nhóm."
+  },
+  {
+   "type": "food",
+   "name": "Nhà hàng Hùng Phát",
+   "pin": {
+    "lat": 20.46529,
+    "lng": 105.22262,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "ẩm thực"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 110000,
+   "photo": "com-tam",
+   "description": "Quán cơm gia đình ở bản Hiêu, món bản địa đơn giản, hợp nhóm trekking cần ăn no trước cung đi bộ dài."
+  },
+  {
+   "type": "food",
+   "name": "Na Cò Nhán Ơi",
+   "pin": {
+    "lat": 20.44832,
+    "lng": 105.15611,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "chill"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 50000,
+   "photo": "ca-phe-trung",
+   "description": "Quán cà phê nhỏ cạnh đường bản Đôn, ngồi nghỉ chân, uống nước và ngắm ruộng bậc thang giữa hai chặng đi."
+  },
+  {
+   "type": "sight",
+   "name": "Khu bảo tồn thiên nhiên Pù Luông",
+   "pin": {
+    "lat": 20.46653,
+    "lng": 105.17268,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "núi",
+    "phượt"
+   ],
+   "outdoor": true,
+   "hours": "Cả ngày",
+   "pricePerPerson": 0,
+   "photo": "mountain-pass",
+   "description": "Rừng nguyên sinh và núi đá vôi bao quanh các bản; nhiều cung trekking nửa ngày đến hai ngày, nên đi cùng người bản địa."
+  },
+  {
+   "type": "sight",
+   "name": "Bản Đôn",
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "văn hoá",
+    "núi"
+   ],
+   "outdoor": true,
+   "hours": "Cả ngày",
+   "pricePerPerson": 0,
+   "photo": "rice-terrace",
+   "description": "Bản người Thái với nhà sàn, guồng nước và ruộng bậc thang ven đường; điểm xuất phát dễ cho người mới trekking."
+  },
+  {
+   "type": "sight",
+   "name": "Bản Kho Mường",
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "phượt",
+    "văn hoá"
+   ],
+   "outdoor": true,
+   "hours": "Cả ngày",
+   "pricePerPerson": 0,
+   "photo": "cave",
+   "description": "Bản nằm sâu trong thung lũng núi đá, cung đi bộ dốc qua rừng và hang động, hợp người đã quen trekking."
+  },
+  {
+   "type": "sight",
+   "name": "Bản Hiêu",
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "núi",
+    "chill"
+   ],
+   "outdoor": true,
+   "hours": "Cả ngày",
+   "pricePerPerson": 0,
+   "photo": "waterfall",
+   "description": "Bản người Thái bên thác Hiêu nhiều tầng; đi bộ dọc suối, tắm thác vào ngày nắng, mùa đông nước khá lạnh."
+  },
+  {
+   "type": "sight",
+   "name": "Chợ Phố Đoàn",
+   "pin": {
+    "lat": 20.44687,
+    "lng": 105.18296,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "văn hoá",
+    "ẩm thực"
+   ],
+   "outdoor": true,
+   "hours": "Buổi sáng",
+   "pricePerPerson": 0,
+   "photo": "market",
+   "description": "Chợ phiên của người Thái và Mường gần Pù Luông, xem đồ thổ cẩm, đặc sản núi rừng; hỏi homestay ngày họp chợ."
+  },
+  {
+   "type": "stay",
+   "name": "Puluong Retreat",
+   "pin": {
+    "lat": 20.44517,
+    "lng": 105.15018,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "chill"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "address": "QL15C, Thành Lâm, Bá Thước",
+   "pricePerPerson": 1200000,
+   "photo": "resort",
+   "description": "Khu nghỉ có hồ bơi nhìn ra ruộng bậc thang, phòng nhà sàn gỗ; hợp cặp đôi hoặc nhóm muốn nghỉ thoải mái sau trekking."
+  },
+  {
+   "type": "stay",
+   "name": "Pù Luông Treehouse",
+   "pin": {
+    "lat": 20.44763,
+    "lng": 105.15712,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "chill"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 600000,
+   "photo": "bungalow",
+   "description": "Chỗ ở kiểu nhà trên cây giữa thung lũng lúa, trải nghiệm lạ cho nhóm bạn trẻ; buổi tối khá lạnh, mang áo ấm."
+  },
+  {
+   "type": "stay",
+   "name": "Pu Luong Mist Valley Homestay",
+   "pin": {
+    "lat": 20.45308,
+    "lng": 105.14439,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "chill"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "address": "Thôn Bâm, Pù Luông",
+   "pricePerPerson": 350000,
+   "photo": "homestay",
+   "description": "Homestay ở thôn Bâm, sáng sớm sương phủ thung lũng; chủ nhà có thể dẫn đường trekking quanh bản."
+  },
+  {
+   "type": "stay",
+   "name": "Pù Luông Riverside Lodge",
+   "pin": {
+    "lat": 20.45747,
+    "lng": 105.22832,
+    "source": "OpenStreetMap"
+   },
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "chill"
+   ],
+   "outdoor": false,
+   "hours": "",
+   "pricePerPerson": 400000,
+   "photo": "bungalow",
+   "description": "Nhà nghỉ ven suối gần bản Hiêu, tiện đi bộ lên thác vào buổi sáng khi còn ít người."
+  },
+  {
+   "type": "transport",
+   "name": "Bến xe Mỹ Đình",
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "phượt"
+   ],
+   "outdoor": false,
+   "hours": "Nhiều chuyến mỗi ngày",
+   "pricePerPerson": 150000,
+   "photo": "bus",
+   "description": "Có xe khách Hà Nội đi Bá Thước, khoảng 4 giờ; nhờ homestay đón ở ngã ba gần nhất vì xe không vào tận bản."
+  },
+  {
+   "type": "transport",
+   "name": "Bến xe Giáp Bát",
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "tags": [
+    "phượt"
+   ],
+   "outdoor": false,
+   "hours": "Nhiều chuyến mỗi ngày",
+   "pricePerPerson": 150000,
+   "photo": "bus",
+   "description": "Bến xe phía nam Hà Nội, có tuyến đi Thanh Hóa qua Bá Thước; hỏi trước nhà xe chuyến dừng gần Pù Luông."
+  }
+ ],
+ "templates": [
+  {
+   "days": 2,
+   "dayPlaces": [
+    [
+     "Bản Đôn",
+     "Culture Pu Luong",
+     "Na Cò Nhán Ơi"
+    ],
+    [
+     "Bản Hiêu",
+     "Nhà Hàng Lý Vân 2",
+     "Chợ Phố Đoàn"
+    ]
+   ]
+  },
+  {
+   "days": 3,
+   "dayPlaces": [
+    [
+     "Bản Đôn",
+     "Culture Pu Luong"
+    ],
+    [
+     "Khu bảo tồn thiên nhiên Pù Luông",
+     "Bản Kho Mường",
+     "NaHa View Restaurant and Homestay"
+    ],
+    [
+     "Bản Hiêu",
+     "Nhà Hàng Lý Vân 2"
+    ]
+   ]
+  },
+  {
+   "days": 4,
+   "dayPlaces": [
+    [
+     "Bản Đôn",
+     "Culture Pu Luong"
+    ],
+    [
+     "Khu bảo tồn thiên nhiên Pù Luông",
+     "NaHa View Restaurant and Homestay"
+    ],
+    [
+     "Bản Kho Mường",
+     "Na Cò Nhán Ơi"
+    ],
+    [
+     "Bản Hiêu",
+     "Nhà hàng Hùng Phát",
+     "Chợ Phố Đoàn"
+    ]
+   ]
+  }
+ ],
+ "prepTodos": [
+  {
+   "group": "luggage",
+   "title": "Giày trekking, áo khoác: sáng tối mùa đông lạnh"
+  },
+  {
+   "group": "booking",
+   "title": "Nhờ homestay đón ở điểm xuống xe"
+  },
+  {
+   "group": "other",
+   "title": "Mang tiền mặt, ít cây ATM trong bản"
+  }
+ ]
+}
