@@ -27,6 +27,34 @@ def cmd_build(args) -> int:
                  run=lambda t: research(t, catalog, gemini, pinner, search=not args.no_search))
 
 
+def cmd_stage(args) -> int:
+    import json
+    from wander_content.catalog_io import load
+    from wander_content.geocode import Pinner
+    from wander_content.manual import stage_research, stage_trend_month
+    catalog = load(config.MOCK_DIR)
+    pinner = Pinner.default(config.load_keys().maptiler)
+    config.OUT_DIR.mkdir(parents=True, exist_ok=True)
+    for path in args.files:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        if "month" in data:
+            out = config.OUT_DIR / "trends.json"
+            current = json.loads(out.read_text(encoding="utf-8")) if out.exists() else catalog.trends
+            out.write_text(json.dumps(stage_trend_month(data, current), ensure_ascii=False, indent=1),
+                           encoding="utf-8")
+            print(f"{path}: xu hướng tháng {data['month']} → out/trends.json")
+            continue
+        s = stage_research(data, catalog, pinner)
+        lines = s.report if s else [f"## {path}", "- Không ghi được"]
+        if s:
+            (config.OUT_DIR / f"{s.destination['id']}.json").write_text(s.to_json(), encoding="utf-8")
+            print(f"{path}: {s.destination['id']}, {len(s.places)} nơi")
+        with (config.OUT_DIR / "report.md").open("a", encoding="utf-8") as f:
+            f.write("\n".join(lines) + "\n\n")
+    return 0
+
+
 def _print_result(r) -> None:
     for w in r.warnings:
         print(f"cảnh báo: {w}")
@@ -75,11 +103,15 @@ def main(argv: list[str] | None = None) -> int:
                    help="don't use Google Search (free-tier keys); places still need a map match")
     t = sub.add_parser("trends", help="12 months of trends into out/trends.json")
     t.add_argument("--no-search", action="store_true")
+    st = sub.add_parser("stage", help="stage research written by hand (no Gemini) into out/")
+    st.add_argument("files", nargs="+", help="research JSON files (see wander_content/manual.py)")
     sub.add_parser("check", help="check staged data merged with the app's data")
     sub.add_parser("import", help="check, then write into the app's assets/mock")
     args = p.parse_args(argv)
     if args.cmd == "build":
         return cmd_build(args)
+    if args.cmd == "stage":
+        return cmd_stage(args)
     if args.cmd == "trends":
         return cmd_trends(args)
     return cmd_check(args, write=args.cmd == "import")
