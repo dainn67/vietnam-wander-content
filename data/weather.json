@@ -1,0 +1,557 @@
+{
+ "hanoi": [
+  {
+   "condition": "cloudy",
+   "tempC": 19,
+   "rainChance": 28
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 20,
+   "rainChance": 32
+  },
+  {
+   "condition": "sunny",
+   "tempC": 18,
+   "rainChance": 14
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 21,
+   "rainChance": 30
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 19,
+   "rainChance": 34
+  },
+  {
+   "condition": "rain",
+   "tempC": 14,
+   "rainChance": 70
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 20,
+   "rainChance": 32
+  }
+ ],
+ "sapa": [
+  {
+   "condition": "cloudy",
+   "tempC": 11,
+   "rainChance": 28
+  },
+  {
+   "condition": "rain",
+   "tempC": 9,
+   "rainChance": 70
+  },
+  {
+   "condition": "rain",
+   "tempC": 7,
+   "rainChance": 75
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 13,
+   "rainChance": 30
+  },
+  {
+   "condition": "sunny",
+   "tempC": 11,
+   "rainChance": 10
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 9,
+   "rainChance": 28
+  },
+  {
+   "condition": "storm",
+   "tempC": 9,
+   "rainChance": 90
+  }
+ ],
+ "hagiang": [
+  {
+   "condition": "cloudy",
+   "tempC": 15,
+   "rainChance": 28
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 16,
+   "rainChance": 32
+  },
+  {
+   "condition": "sunny",
+   "tempC": 14,
+   "rainChance": 14
+  },
+  {
+   "condition": "sunny",
+   "tempC": 17,
+   "rainChance": 17
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 15,
+   "rainChance": 34
+  },
+  {
+   "condition": "rain",
+   "tempC": 10,
+   "rainChance": 70
+  },
+  {
+   "condition": "rain",
+   "tempC": 13,
+   "rainChance": 75
+  }
+ ],
+ "ninhbinh": [
+  {
+   "condition": "cloudy",
+   "tempC": 20,
+   "rainChance": 28
+  },
+  {
+   "condition": "sunny",
+   "tempC": 21,
+   "rainChance": 11
+  },
+  {
+   "condition": "sunny",
+   "tempC": 19,
+   "rainChance": 14
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 22,
+   "rainChance": 30
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 20,
+   "rainChance": 34
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 18,
+   "rainChance": 28
+  },
+  {
+   "condition": "rain",
+   "tempC": 18,
+   "rainChance": 75
+  }
+ ],
+ "halong": [
+  {
+   "condition": "cloudy",
+   "tempC": 20,
+   "rainChance": 28
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 21,
+   "rainChance": 32
+  },
+  {
+   "condition": "sunny",
+   "tempC": 19,
+   "rainChance": 14
+  },
+  {
+   "condition": "sunny",
+   "tempC": 22,
+   "rainChance": 17
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 20,
+   "rainChance": 34
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 18,
+   "rainChance": 28
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 21,
+   "rainChance": 32
+  }
+ ],
+ "hue": [
+  {
+   "condition": "rain",
+   "tempC": 18,
+   "rainChance": 65
+  },
+  {
+   "condition": "rain",
+   "tempC": 19,
+   "rainChance": 70
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 20,
+   "rainChance": 36
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 23,
+   "rainChance": 30
+  },
+  {
+   "condition": "rain",
+   "tempC": 18,
+   "rainChance": 65
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 19,
+   "rainChance": 28
+  },
+  {
+   "condition": "sunny",
+   "tempC": 22,
+   "rainChance": 16
+  }
+ ],
+ "danang": [
+  {
+   "condition": "cloudy",
+   "tempC": 24,
+   "rainChance": 28
+  },
+  {
+   "condition": "rain",
+   "tempC": 22,
+   "rainChance": 70
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 23,
+   "rainChance": 36
+  },
+  {
+   "condition": "sunny",
+   "tempC": 26,
+   "rainChance": 17
+  },
+  {
+   "condition": "sunny",
+   "tempC": 24,
+   "rainChance": 10
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 22,
+   "rainChance": 28
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 25,
+   "rainChance": 32
+  }
+ ],
+ "hoian": [
+  {
+   "condition": "cloudy",
+   "tempC": 25,
+   "rainChance": 28
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 26,
+   "rainChance": 32
+  },
+  {
+   "condition": "rain",
+   "tempC": 21,
+   "rainChance": 75
+  },
+  {
+   "condition": "sunny",
+   "tempC": 27,
+   "rainChance": 17
+  },
+  {
+   "condition": "sunny",
+   "tempC": 25,
+   "rainChance": 10
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 23,
+   "rainChance": 28
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 26,
+   "rainChance": 32
+  }
+ ],
+ "dalat": [
+  {
+   "condition": "sunny",
+   "tempC": 18,
+   "rainChance": 8
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 19,
+   "rainChance": 32
+  },
+  {
+   "condition": "sunny",
+   "tempC": 17,
+   "rainChance": 14
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 20,
+   "rainChance": 30
+  },
+  {
+   "condition": "rain",
+   "tempC": 15,
+   "rainChance": 65
+  },
+  {
+   "condition": "rain",
+   "tempC": 13,
+   "rainChance": 70
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 19,
+   "rainChance": 32
+  }
+ ],
+ "nhatrang": [
+  {
+   "condition": "sunny",
+   "tempC": 27,
+   "rainChance": 8
+  },
+  {
+   "condition": "sunny",
+   "tempC": 28,
+   "rainChance": 11
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 26,
+   "rainChance": 36
+  },
+  {
+   "condition": "sunny",
+   "tempC": 29,
+   "rainChance": 17
+  },
+  {
+   "condition": "sunny",
+   "tempC": 27,
+   "rainChance": 10
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 25,
+   "rainChance": 28
+  },
+  {
+   "condition": "sunny",
+   "tempC": 28,
+   "rainChance": 16
+  }
+ ],
+ "quynhon": [
+  {
+   "condition": "sunny",
+   "tempC": 27,
+   "rainChance": 8
+  },
+  {
+   "condition": "sunny",
+   "tempC": 28,
+   "rainChance": 11
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 26,
+   "rainChance": 36
+  },
+  {
+   "condition": "sunny",
+   "tempC": 29,
+   "rainChance": 17
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 27,
+   "rainChance": 34
+  },
+  {
+   "condition": "sunny",
+   "tempC": 25,
+   "rainChance": 13
+  },
+  {
+   "condition": "sunny",
+   "tempC": 28,
+   "rainChance": 16
+  }
+ ],
+ "phuquoc": [
+  {
+   "condition": "sunny",
+   "tempC": 30,
+   "rainChance": 8
+  },
+  {
+   "condition": "sunny",
+   "tempC": 31,
+   "rainChance": 11
+  },
+  {
+   "condition": "sunny",
+   "tempC": 29,
+   "rainChance": 14
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 32,
+   "rainChance": 30
+  },
+  {
+   "condition": "sunny",
+   "tempC": 30,
+   "rainChance": 10
+  },
+  {
+   "condition": "sunny",
+   "tempC": 28,
+   "rainChance": 13
+  },
+  {
+   "condition": "rain",
+   "tempC": 28,
+   "rainChance": 75
+  }
+ ],
+ "puluong": [
+  {
+   "condition": "cloudy",
+   "tempC": 20,
+   "rainChance": 28
+  },
+  {
+   "condition": "sunny",
+   "tempC": 21,
+   "rainChance": 11
+  },
+  {
+   "condition": "sunny",
+   "tempC": 19,
+   "rainChance": 14
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 22,
+   "rainChance": 30
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 20,
+   "rainChance": 34
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 18,
+   "rainChance": 28
+  },
+  {
+   "condition": "rain",
+   "tempC": 18,
+   "rainChance": 75
+  }
+ ],
+ "taxua": [
+  {
+   "condition": "cloudy",
+   "tempC": 19,
+   "rainChance": 28
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 20,
+   "rainChance": 32
+  },
+  {
+   "condition": "sunny",
+   "tempC": 18,
+   "rainChance": 14
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 21,
+   "rainChance": 30
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 19,
+   "rainChance": 34
+  },
+  {
+   "condition": "rain",
+   "tempC": 14,
+   "rainChance": 70
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 20,
+   "rainChance": 32
+  }
+ ],
+ "tayninh": [
+  {
+   "condition": "sunny",
+   "tempC": 30,
+   "rainChance": 8
+  },
+  {
+   "condition": "sunny",
+   "tempC": 31,
+   "rainChance": 11
+  },
+  {
+   "condition": "sunny",
+   "tempC": 29,
+   "rainChance": 14
+  },
+  {
+   "condition": "cloudy",
+   "tempC": 32,
+   "rainChance": 30
+  },
+  {
+   "condition": "sunny",
+   "tempC": 30,
+   "rainChance": 10
+  },
+  {
+   "condition": "sunny",
+   "tempC": 28,
+   "rainChance": 13
+  },
+  {
+   "condition": "rain",
+   "tempC": 28,
+   "rainChance": 75
+  }
+ ]
+}

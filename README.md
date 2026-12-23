@@ -1,15 +1,16 @@
 # Vietnam Wander content tool
 
-Researches real places, exact map pins and 12 months of trends, checks them,
-and writes them into the app's `assets/mock/`. Python 3.11+, no installs.
+Keeps the app's catalog in `data/` (places, destinations, plans, trends,
+photos), checks it, and publishes it for the app to download. Python 3.11+,
+no installs.
 
 Design: `../vietnam-wander/docs/superpowers/specs/2026-12-17-content-tool-design.md`
 
 ## Keys
 
-Reads `../vietnam-wander/env.json` (`GEMINI_API_KEY`, `MAPTILER_KEY`).
-A local `env.json` here with `GEMINI_TOOL_KEY` wins. Google Search in Gemini
-needs billing on for the key's Google project.
+Only the Gemini commands (`build`, `trends`) need keys: `GEMINI_API_KEY`
+(and optionally `MAPTILER_KEY`) from the environment, or a git-ignored
+`env.json` here. Never commit keys.
 
 ## Commands
 
@@ -17,10 +18,10 @@ needs billing on for the key's Google project.
     python3 content.py build "Mộc Châu"       # a new destination
     python3 content.py build --all            # every destination in the app
     python3 content.py trends                 # 12 months → out/trends.json
-    python3 content.py check                  # check out/ merged with the app's data
-    python3 content.py import                 # check, then write assets/mock
+    python3 content.py check                  # check out/ merged with data/
+    python3 content.py import                 # check, then write data/
 
-Read `out/report.md` before importing. App checkout elsewhere: `VW_APP=/path`.
+Read `out/report.md` before importing.
 
 ## Tests
 

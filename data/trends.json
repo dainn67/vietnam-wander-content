@@ -1,0 +1,74 @@
+{
+ "tiktokKeywords": [
+  "săn mây Đà Lạt",
+  "ăn gì ở Hội An",
+  "check-in Cầu Vàng Đà Nẵng",
+  "Hà Giang tháng 10",
+  "homestay chill Ninh Bình",
+  "quán cà phê Hà Nội",
+  "hải sản Quy Nhơn",
+  "Phú Quốc 3 ngày 2 đêm"
+ ],
+ "seasonalDestinationIds": [
+  "dalat",
+  "phuquoc",
+  "quynhon",
+  "nhatrang"
+ ],
+ "dishPlaceIds": [
+  "dalat-banh-can-nha-chung",
+  "hoian-cao-lau-thanh",
+  "hue-bun-bo-ba-tuyet",
+  "hanoi-pho-thin",
+  "danang-mi-quang-ba-mua",
+  "hoian-banh-mi-phuong"
+ ],
+ "sampleTemplateIds": [
+  "dalat-3d",
+  "hoian-2d",
+  "phuquoc-4d",
+  "hanoi-3d"
+ ],
+ "months": {
+  "12": {
+   "tiktokKeywords": [
+    "săn mây Tà Xùa",
+    "trekking sống lưng khủng long",
+    "Pù Luông mùa đông",
+    "leo núi Bà Đen đường cột điện",
+    "trekking cho người mới",
+    "hoa tam giác mạch Hà Giang tháng 12",
+    "mai anh đào Đà Lạt",
+    "Sa Pa mùa đông"
+   ],
+   "seasonalDestinationIds": [
+    "taxua",
+    "puluong",
+    "tayninh",
+    "hagiang",
+    "dalat",
+    "sapa"
+   ],
+   "dishPlaceIds": [
+    "taxua-ruong-cafe-ta-xua",
+    "puluong-culture-pu-luong",
+    "tayninh-nha-hang-sinh-thai-lac-vien",
+    "dalat-banh-can-nha-chung"
+   ],
+   "sampleTemplateIds": [
+    "taxua-2d",
+    "puluong-3d",
+    "tayninh-2d",
+    "hagiang-3d"
+   ],
+   "reasons": {
+    "taxua": "Mùa săn mây đẹp nhất, giới trẻ rủ nhau trekking cuối tuần",
+    "puluong": "Trời mát khô, hợp trekking qua bản và ruộng bậc thang",
+    "tayninh": "Mùa khô bắt đầu, cung leo núi Bà Đen cho người mới",
+    "hagiang": "Hoa tam giác mạch nở rộ tháng 12",
+    "dalat": "Mùa mai anh đào và dã quỳ",
+    "sapa": "Mùa đông, có thể gặp băng tuyết trên Fansipan"
+   }
+  }
+ }
+}

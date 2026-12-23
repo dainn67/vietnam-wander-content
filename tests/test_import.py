@@ -20,7 +20,7 @@ class ImportTest(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name)
         self.mock, self.out = root / "mock", root / "out"
-        shutil.copytree(config.MOCK_DIR, self.mock)
+        shutil.copytree(config.DATA_DIR, self.mock)
         self.out.mkdir()
 
     def tearDown(self):

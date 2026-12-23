@@ -1,0 +1,432 @@
+[
+ {
+  "id": "hanoi",
+  "name": "Hà Nội",
+  "region": "Miền Bắc",
+  "lat": 21.0285,
+  "lng": 105.8542,
+  "image": "images/destinations/hanoi.jpg",
+  "intro": "Thủ đô ngàn năm văn hiến với nét cổ kính của phố cổ, hồ Gươm thơ mộng và nền ẩm thực đường phố tinh tế, đậm đà bản sắc Việt.",
+  "bestMonths": [
+   3,
+   4,
+   9,
+   10,
+   11
+  ],
+  "tags": [
+   "văn hoá",
+   "ẩm thực",
+   "chill"
+  ],
+  "aliases": [
+   "ha noi",
+   "hanoi",
+   "hn",
+   "thu do",
+   "ha noi city"
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "sapa",
+  "name": "Sa Pa",
+  "region": "Miền Bắc",
+  "lat": 22.3364,
+  "lng": 103.8438,
+  "image": "images/destinations/sapa.jpg",
+  "intro": "Sa Pa là thị trấn vùng cao nổi tiếng với khí hậu mát mẻ, những thửa ruộng bậc thang kỳ vĩ và nét văn hóa đặc sắc của các dân tộc thiểu số vùng Tây Bắc.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "tags": [
+   "núi",
+   "văn hoá",
+   "phượt"
+  ],
+  "aliases": [
+   "sa pa",
+   "sapa",
+   "sa-pa",
+   "Sapa",
+   "Sa Pa",
+   "Thành phố trong sương"
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "hagiang",
+  "name": "Hà Giang",
+  "region": "Miền Bắc",
+  "lat": 22.8233,
+  "lng": 104.9784,
+  "image": "images/destinations/hagiang.jpg",
+  "intro": "Hà Giang là vùng đất địa đầu Tổ quốc với những cung đường đèo hùng vĩ, cao nguyên đá trập trùng và sắc hoa tam giác mạch làm say lòng bao du khách.",
+  "bestMonths": [
+   1,
+   9,
+   10,
+   11,
+   12
+  ],
+  "tags": [
+   "núi",
+   "phượt",
+   "văn hoá"
+  ],
+  "aliases": [
+   "ha giang",
+   "hagiang",
+   "hg",
+   "vung cao ha giang"
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "ninhbinh",
+  "name": "Ninh Bình",
+  "region": "Miền Bắc",
+  "lat": 20.2506,
+  "lng": 105.9745,
+  "image": "images/destinations/ninhbinh.jpg",
+  "intro": "Ninh Bình là vùng đất cố đô với cảnh quan núi đá vôi hùng vĩ, hệ thống hang động kỳ ảo và những cánh đồng lúa chín vàng rực rỡ bên dòng sông thơ mộng.",
+  "bestMonths": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "tags": [
+   "núi",
+   "văn hoá",
+   "chill"
+  ],
+  "aliases": [
+   "ninh binh",
+   "ninhbinh",
+   "nb",
+   "tam coc",
+   "cố đô"
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "halong",
+  "name": "Hạ Long",
+  "region": "Miền Bắc",
+  "lat": 20.9101,
+  "lng": 107.1839,
+  "image": "images/destinations/halong.jpg",
+  "intro": "Di sản thiên nhiên thế giới với hàng nghìn đảo đá vôi kỳ vĩ trên mặt nước xanh ngọc, là điểm đến lý tưởng để du thuyền và khám phá hang động.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "tags": [
+   "biển",
+   "văn hoá",
+   "chill"
+  ],
+  "aliases": [
+   "ha long",
+   "halong",
+   "vinh ha long",
+   "hl",
+   "Ha Long",
+   "Vinh Ha Long"
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "hue",
+  "name": "Huế",
+  "region": "Miền Trung",
+  "lat": 16.4637,
+  "lng": 107.5909,
+  "image": "images/destinations/hue.jpg",
+  "intro": "Huế là vùng đất cố đô trầm mặc với những đền đài cổ kính, dòng sông Hương thơ mộng và nền ẩm thực cung đình tinh tế đầy sức hút.",
+  "bestMonths": [
+   2,
+   3,
+   4,
+   8,
+   9
+  ],
+  "tags": [
+   "văn hoá",
+   "ẩm thực",
+   "chill"
+  ],
+  "aliases": [
+   "hue",
+   "co do hue",
+   "thua thien hue",
+   "Cố đô",
+   "Xứ Huế"
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "danang",
+  "name": "Đà Nẵng",
+  "region": "Miền Trung",
+  "lat": 16.0544,
+  "lng": 108.2022,
+  "image": "images/destinations/danang.jpg",
+  "intro": "Đà Nẵng là điểm đến lý tưởng với sự kết hợp hài hòa giữa bãi biển Mỹ Khê quyến rũ, những cây cầu biểu tượng và không khí trong lành, hiện đại.",
+  "bestMonths": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "biển",
+   "ẩm thực",
+   "chill"
+  ],
+  "aliases": [
+   "da nang",
+   "danang",
+   "dn",
+   "Đà Nẵng",
+   "Thành phố đáng sống",
+   "ĐN"
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "hoian",
+  "name": "Hội An",
+  "region": "Miền Trung",
+  "lat": 15.8801,
+  "lng": 108.338,
+  "image": "images/destinations/hoian.jpg",
+  "intro": "Phố cổ lung linh đèn lồng bên sông Hoài, Di sản thế giới với nhà cổ, tiệm may và những món ăn như cao lầu, bánh mì Phượng.",
+  "bestMonths": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "tags": [
+   "văn hoá",
+   "ẩm thực",
+   "chill",
+   "biển"
+  ],
+  "aliases": [
+   "hoi an",
+   "hoian",
+   "ha"
+  ]
+ },
+ {
+  "id": "dalat",
+  "name": "Đà Lạt",
+  "region": "Tây Nguyên",
+  "lat": 11.9404,
+  "lng": 108.4583,
+  "image": "images/destinations/dalat.jpg",
+  "intro": "Thành phố ngàn hoa mát lạnh quanh năm với đồi thông, hồ Xuân Hương, đồi chè Cầu Đất và nhiều quán cà phê view đẹp. Cuối năm là mùa hoa dã quỳ và mai anh đào.",
+  "bestMonths": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "tags": [
+   "núi",
+   "chill",
+   "ẩm thực"
+  ],
+  "aliases": [
+   "da lat",
+   "dalat",
+   "dl",
+   "thanh pho ngan hoa"
+  ]
+ },
+ {
+  "id": "nhatrang",
+  "name": "Nha Trang",
+  "region": "Miền Trung",
+  "lat": 12.2388,
+  "lng": 109.1967,
+  "image": "images/destinations/nhatrang.jpg",
+  "intro": "Thành phố biển với vịnh nước xanh, các đảo, tháp Chăm cổ và hải sản tươi. Nhiều nắng, nhộn nhịp, hợp đi gia đình và nhóm bạn.",
+  "bestMonths": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "biển",
+   "ẩm thực",
+   "chill"
+  ],
+  "aliases": [
+   "nha trang",
+   "nhatrang",
+   "nt"
+  ]
+ },
+ {
+  "id": "quynhon",
+  "name": "Quy Nhơn",
+  "region": "Miền Trung",
+  "lat": 13.783,
+  "lng": 109.2196,
+  "image": "images/destinations/quynhon.jpg",
+  "intro": "Thành phố biển yên bình của Bình Định với bờ biển hoang sơ, Kỳ Co, Eo Gió, tháp Chăm và võ cổ truyền. Ít đông đúc hơn Nha Trang.",
+  "bestMonths": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "tags": [
+   "biển",
+   "chill",
+   "ẩm thực"
+  ],
+  "aliases": [
+   "quy nhon",
+   "quynhon",
+   "qn",
+   "binh dinh"
+  ]
+ },
+ {
+  "id": "phuquoc",
+  "island": true,
+  "name": "Phú Quốc",
+  "region": "Miền Nam",
+  "lat": 10.2899,
+  "lng": 103.984,
+  "image": "images/destinations/phuquoc.jpg",
+  "intro": "Đảo ngọc phía Nam với biển xanh, bãi Sao cát trắng, rừng nguyên sinh và nước mắm nổi tiếng. Mùa khô từ tháng 11 đến tháng 4 là đẹp nhất.",
+  "bestMonths": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "tags": [
+   "biển",
+   "chill",
+   "ẩm thực"
+  ],
+  "aliases": [
+   "phu quoc",
+   "phuquoc",
+   "pq",
+   "dao ngoc"
+  ]
+ },
+ {
+  "id": "puluong",
+  "name": "Pù Luông",
+  "region": "Miền Bắc",
+  "lat": 20.455,
+  "lng": 105.18,
+  "image": "images/places/rice-terrace.jpg",
+  "intro": "Khu bảo tồn ở Thanh Hóa với bản Thái, ruộng bậc thang và cung trekking qua làng, yên tĩnh hơn Sa Pa, hợp đi cuối tuần.",
+  "bestMonths": [
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "tags": [
+   "núi",
+   "chill",
+   "phượt"
+  ],
+  "aliases": [
+   "pu luong",
+   "pù luông thanh hóa"
+  ],
+  "suggestedDays": 3,
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "taxua",
+  "name": "Tà Xùa",
+  "region": "Miền Bắc",
+  "lat": 21.3,
+  "lng": 104.435,
+  "image": "images/places/mountain-pass.jpg",
+  "intro": "Xã vùng cao ở Bắc Yên, Sơn La, nổi tiếng săn mây và trekking sống lưng khủng long, được giới trẻ săn lùng mỗi mùa đông.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "tags": [
+   "núi",
+   "phượt"
+  ],
+  "aliases": [
+   "ta xua",
+   "tà xùa sơn la",
+   "song lung khung long"
+  ],
+  "suggestedDays": 2,
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "tayninh",
+  "name": "Tây Ninh",
+  "region": "Miền Nam",
+  "lat": 11.34,
+  "lng": 106.15,
+  "image": "images/places/pagoda.jpg",
+  "intro": "Gần Sài Gòn, có núi Bà Đen cao nhất Nam Bộ: cung trekking cho người mới, kết hợp viếng Tòa Thánh Cao Đài và ăn đặc sản.",
+  "bestMonths": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "tags": [
+   "núi",
+   "văn hoá",
+   "phượt"
+  ],
+  "aliases": [
+   "tay ninh",
+   "nui ba den",
+   "núi bà đen"
+  ],
+  "suggestedDays": 2,
+  "updatedAt": "2026-12-17"
+ }
+]

@@ -45,8 +45,8 @@ def expected_level(kind: str, price: int) -> int:
 
 
 def check(new: Catalog, old: Catalog, changed_ids: set[str],
-          assets_dir: Path | None = None) -> CheckResult:
-    assets = assets_dir or (config.APP / "assets")
+          bundled: set[str] | None = None) -> CheckResult:
+    images = config.bundled_images() if bundled is None else bundled
     r = CheckResult()
     err, warn = r.errors.append, r.warnings.append
 
@@ -111,7 +111,7 @@ def check(new: Catalog, old: Catalog, changed_ids: set[str],
             err(f"{did}: tags {bad_tags} not allowed")
         if len(d["tags"]) > 3:
             text_rule(did, "more than 3 tags")
-        if not (assets / d["image"]).exists():
+        if d["image"] not in images:
             err(f"{did}: image {d['image']} not in the app")
         if len(new.weather.get(did, [])) != 7:
             err(f"{did}: needs 7 weather days")
@@ -152,7 +152,7 @@ def check(new: Catalog, old: Catalog, changed_ids: set[str],
         bad_tags = [t for t in p["tags"] if t not in config.TAGS]
         if bad_tags:
             err(f"{pid}: tags {bad_tags} not allowed")
-        if not (assets / p["image"]).exists():
+        if p["image"] not in images:
             err(f"{pid}: image {p['image']} not in the app")
         if not 60 <= len(p["description"]) <= 220:
             text_rule(pid, f"description is {len(p['description'])} chars (60-220)")

@@ -24,9 +24,9 @@ def merged(mock_dir: Path, out_dir: Path, today: str) -> tuple[Catalog, Catalog,
 
 
 def import_all(mock_dir: Path, out_dir: Path, today: str, write: bool = True,
-               assets_dir: Path | None = None) -> CheckResult:
+               bundled: set[str] | None = None) -> CheckResult:
     old, new, changed = merged(mock_dir, out_dir, today)
-    r = check(new, old, changed, assets_dir)
+    r = check(new, old, changed, bundled)
     if r.ok and write:
         save(new, mock_dir)
     return r

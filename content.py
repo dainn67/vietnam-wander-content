@@ -11,14 +11,14 @@ def _services(args):
     from wander_content.geocode import Pinner
     keys = config.load_keys()
     if not keys.gemini:
-        sys.exit("Thiếu GEMINI_API_KEY (env.json của app) hoặc GEMINI_TOOL_KEY (env.json ở đây).")
+        sys.exit("Thiếu GEMINI_API_KEY: đặt biến môi trường hoặc ghi vào env.json ở đây (không commit).")
     return Gemini(keys.gemini), Pinner.default(keys.maptiler)
 
 
 def cmd_build(args) -> int:
     from wander_content.catalog_io import load
     from wander_content.research import build, research
-    catalog = load(config.MOCK_DIR)
+    catalog = load(config.DATA_DIR)
     targets = [d["id"] for d in catalog.destinations] if args.all else args.targets
     if not targets:
         sys.exit("Cho biết điểm đến (vd: dalat hoặc \"Mộc Châu\") hoặc dùng --all.")
@@ -32,7 +32,7 @@ def cmd_stage(args) -> int:
     from wander_content.catalog_io import load
     from wander_content.geocode import Pinner
     from wander_content.manual import stage_research, stage_trend_month
-    catalog = load(config.MOCK_DIR)
+    catalog = load(config.DATA_DIR)
     pinner = Pinner.default(config.load_keys().maptiler)
     config.OUT_DIR.mkdir(parents=True, exist_ok=True)
     for path in args.files:
@@ -72,7 +72,7 @@ def cmd_trends(args) -> int:
     import json
     from wander_content.importer import merged
     from wander_content.trends import build_trends
-    _, catalog, _ = merged(config.MOCK_DIR, config.OUT_DIR, _today())
+    _, catalog, _ = merged(config.DATA_DIR, config.OUT_DIR, _today())
     gemini, _ = _services(args)
     trends = build_trends(catalog, gemini, search=not args.no_search)
     config.OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -83,12 +83,12 @@ def cmd_trends(args) -> int:
 
 def cmd_check(args, write: bool) -> int:
     from wander_content.importer import import_all
-    r = import_all(config.MOCK_DIR, config.OUT_DIR, _today(), write=write)
+    r = import_all(config.DATA_DIR, config.OUT_DIR, _today(), write=write)
     _print_result(r)
     if not r.ok:
         print("Không ghi gì vào app." if write else "Sửa lỗi trước khi import.")
         return 1
-    print(f"Đã ghi vào {config.MOCK_DIR}" if write else "Ổn, có thể import.")
+    print(f"Đã ghi vào {config.DATA_DIR}" if write else "Ổn, có thể import.")
     return 0
 
 
@@ -106,7 +106,7 @@ def main(argv: list[str] | None = None) -> int:
     st = sub.add_parser("stage", help="stage research written by hand (no Gemini) into out/")
     st.add_argument("files", nargs="+", help="research JSON files (see wander_content/manual.py)")
     sub.add_parser("check", help="check staged data merged with the app's data")
-    sub.add_parser("import", help="check, then write into the app's assets/mock")
+    sub.add_parser("import", help="check, then write into data/")
     args = p.parse_args(argv)
     if args.cmd == "build":
         return cmd_build(args)

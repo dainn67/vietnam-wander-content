@@ -1,0 +1,250 @@
+{
+ "_common": [
+  {
+   "group": "papers",
+   "title": "Mang theo CCCD hoặc hộ chiếu"
+  },
+  {
+   "group": "luggage",
+   "title": "Sạc dự phòng và dây sạc"
+  },
+  {
+   "group": "luggage",
+   "title": "Thuốc cá nhân và băng cá nhân"
+  },
+  {
+   "group": "papers",
+   "title": "Chụp ảnh giấy tờ lưu vào điện thoại"
+  },
+  {
+   "group": "other",
+   "title": "Mang tiền mặt lẻ cho quán nhỏ"
+  },
+  {
+   "group": "luggage",
+   "title": "Kem chống nắng và nón"
+  }
+ ],
+ "hanoi": [
+  {
+   "group": "luggage",
+   "title": "Áo khoác mỏng cho buổi tối"
+  },
+  {
+   "group": "booking",
+   "title": "Đặt bàn quán bún chả nổi tiếng"
+  },
+  {
+   "group": "other",
+   "title": "Tải bản đồ ngoại tuyến phố cổ"
+  }
+ ],
+ "sapa": [
+  {
+   "group": "luggage",
+   "title": "Áo khoác ấm và găng tay"
+  },
+  {
+   "group": "luggage",
+   "title": "Giày trekking chống trượt"
+  },
+  {
+   "group": "booking",
+   "title": "Đặt vé cáp treo Fansipan"
+  },
+  {
+   "group": "luggage",
+   "title": "Áo mưa mỏng"
+  }
+ ],
+ "hagiang": [
+  {
+   "group": "papers",
+   "title": "Giấy phép lái xe và đăng ký xe"
+  },
+  {
+   "group": "luggage",
+   "title": "Mũ bảo hiểm full-face và áo gió"
+  },
+  {
+   "group": "booking",
+   "title": "Đặt homestay trước ở Đồng Văn"
+  },
+  {
+   "group": "other",
+   "title": "Kiểm tra phanh và đèn xe"
+  }
+ ],
+ "ninhbinh": [
+  {
+   "group": "luggage",
+   "title": "Nón rộng vành và kem chống nắng"
+  },
+  {
+   "group": "booking",
+   "title": "Đặt thuyền Tràng An buổi sáng"
+  },
+  {
+   "group": "luggage",
+   "title": "Giày dễ đi bộ lên Hang Múa"
+  }
+ ],
+ "halong": [
+  {
+   "group": "booking",
+   "title": "Đặt du thuyền trước 1 tuần"
+  },
+  {
+   "group": "luggage",
+   "title": "Thuốc say sóng"
+  },
+  {
+   "group": "luggage",
+   "title": "Áo khoác gió cho buổi sáng trên vịnh"
+  }
+ ],
+ "hue": [
+  {
+   "group": "luggage",
+   "title": "Áo mưa hoặc ô gấp"
+  },
+  {
+   "group": "luggage",
+   "title": "Quần áo kín đáo khi vào lăng và chùa"
+  },
+  {
+   "group": "booking",
+   "title": "Đặt thuyền rồng sông Hương buổi tối"
+  }
+ ],
+ "danang": [
+  {
+   "group": "booking",
+   "title": "Đặt vé Bà Nà Hills trước"
+  },
+  {
+   "group": "luggage",
+   "title": "Đồ bơi và khăn tắm"
+  },
+  {
+   "group": "other",
+   "title": "Kiểm tra giờ phun lửa cầu Rồng"
+  }
+ ],
+ "hoian": [
+  {
+   "group": "luggage",
+   "title": "Giày dép đi bộ phố cổ thoải mái"
+  },
+  {
+   "group": "booking",
+   "title": "Đặt lịch may đo sớm nếu muốn lấy trong chuyến"
+  },
+  {
+   "group": "luggage",
+   "title": "Áo mưa mỏng"
+  }
+ ],
+ "dalat": [
+  {
+   "group": "luggage",
+   "title": "Áo khoác ấm"
+  },
+  {
+   "group": "luggage",
+   "title": "Giày thể thao đi dốc"
+  },
+  {
+   "group": "other",
+   "title": "Sạc đầy máy ảnh để săn mây"
+  },
+  {
+   "group": "booking",
+   "title": "Đặt homestay cuối tuần sớm"
+  }
+ ],
+ "nhatrang": [
+  {
+   "group": "luggage",
+   "title": "Đồ bơi và kính bơi"
+  },
+  {
+   "group": "booking",
+   "title": "Đặt tour 4 đảo trước 1 ngày"
+  },
+  {
+   "group": "luggage",
+   "title": "Kem chống nắng chống nước"
+  }
+ ],
+ "quynhon": [
+  {
+   "group": "luggage",
+   "title": "Đồ bơi và dép đi biển"
+  },
+  {
+   "group": "booking",
+   "title": "Đặt ca nô đi Kỳ Co trước"
+  },
+  {
+   "group": "luggage",
+   "title": "Kem chống nắng và áo chống nắng"
+  }
+ ],
+ "phuquoc": [
+  {
+   "group": "booking",
+   "title": "Đặt vé máy bay và xe đưa đón resort"
+  },
+  {
+   "group": "luggage",
+   "title": "Đồ bơi và túi chống nước"
+  },
+  {
+   "group": "luggage",
+   "title": "Thuốc chống muỗi"
+  }
+ ],
+ "puluong": [
+  {
+   "group": "luggage",
+   "title": "Giày trekking, áo khoác: sáng tối mùa đông lạnh"
+  },
+  {
+   "group": "booking",
+   "title": "Nhờ homestay đón ở điểm xuống xe"
+  },
+  {
+   "group": "other",
+   "title": "Mang tiền mặt, ít cây ATM trong bản"
+  }
+ ],
+ "taxua": [
+  {
+   "group": "luggage",
+   "title": "Áo khoác dày, găng tay: đêm có thể dưới 5°C"
+  },
+  {
+   "group": "luggage",
+   "title": "Giày trekking đế bám, áo mưa mỏng"
+  },
+  {
+   "group": "booking",
+   "title": "Đặt homestay và vé xe trước cuối tuần"
+  }
+ ],
+ "tayninh": [
+  {
+   "group": "luggage",
+   "title": "Giày bám, 2 lít nước, mũ và kem chống nắng"
+  },
+  {
+   "group": "other",
+   "title": "Xuất phát leo núi trước 6 giờ sáng"
+  },
+  {
+   "group": "luggage",
+   "title": "Đồ kín đáo khi viếng Tòa Thánh"
+  }
+ ]
+}

@@ -4,7 +4,7 @@ from wander_content import config
 from wander_content.catalog_io import load
 from wander_content.merge import Staged, merge, dest_id_for
 
-BASE = load(config.MOCK_DIR)
+BASE = load(config.DATA_DIR)
 TODAY = "2026-12-17"
 
 

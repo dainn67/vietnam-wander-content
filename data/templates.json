@@ -1,0 +1,1037 @@
+[
+ {
+  "id": "hoian-2d",
+  "destinationId": "hoian",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "hoian-pho-co-hoi-an",
+    "hoian-cao-lau-thanh",
+    "hoian-chua-cau",
+    "hoian-banh-mi-phuong"
+   ],
+   [
+    "hoian-rung-dua",
+    "hoian-com-ga-ba-buoi",
+    "hoian-bien-an-bang"
+   ]
+  ]
+ },
+ {
+  "id": "hoian-3d",
+  "destinationId": "hoian",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "hoian-pho-co-hoi-an",
+    "hoian-cao-lau-thanh",
+    "hoian-chua-cau",
+    "hoian-banh-mi-phuong"
+   ],
+   [
+    "hoian-rung-dua",
+    "hoian-com-ga-ba-buoi",
+    "hoian-hoa-dang"
+   ],
+   [
+    "hoian-bien-an-bang",
+    "hoian-banh-bao-banh-vac"
+   ]
+  ]
+ },
+ {
+  "id": "hoian-4d",
+  "destinationId": "hoian",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "hoian-pho-co-hoi-an",
+    "hoian-cao-lau-thanh",
+    "hoian-chua-cau"
+   ],
+   [
+    "hoian-rung-dua",
+    "hoian-banh-mi-phuong"
+   ],
+   [
+    "hoian-hoa-dang",
+    "hoian-com-ga-ba-buoi"
+   ],
+   [
+    "hoian-bien-an-bang",
+    "hoian-banh-bao-banh-vac"
+   ]
+  ]
+ },
+ {
+  "id": "dalat-2d",
+  "destinationId": "dalat",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "dalat-ho-xuan-huong",
+    "dalat-banh-can-nha-chung",
+    "dalat-doi-che-cau-dat",
+    "dalat-banh-trang-nuong"
+   ],
+   [
+    "dalat-thac-datanla",
+    "dalat-lau-ga-la-e",
+    "dalat-nha-tho-con-ga"
+   ]
+  ]
+ },
+ {
+  "id": "dalat-3d",
+  "destinationId": "dalat",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "dalat-ho-xuan-huong",
+    "dalat-banh-can-nha-chung",
+    "dalat-doi-che-cau-dat",
+    "dalat-banh-trang-nuong"
+   ],
+   [
+    "dalat-thac-datanla",
+    "dalat-lau-ga-la-e",
+    "dalat-cap-treo-truc-lam"
+   ],
+   [
+    "dalat-nha-tho-con-ga",
+    "dalat-nem-nuong-ba-hung"
+   ]
+  ]
+ },
+ {
+  "id": "dalat-4d",
+  "destinationId": "dalat",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "dalat-ho-xuan-huong",
+    "dalat-banh-can-nha-chung",
+    "dalat-doi-che-cau-dat"
+   ],
+   [
+    "dalat-thac-datanla",
+    "dalat-banh-trang-nuong"
+   ],
+   [
+    "dalat-cap-treo-truc-lam",
+    "dalat-lau-ga-la-e"
+   ],
+   [
+    "dalat-nha-tho-con-ga",
+    "dalat-nem-nuong-ba-hung"
+   ]
+  ]
+ },
+ {
+  "id": "nhatrang-2d",
+  "destinationId": "nhatrang",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "nhatrang-thap-ba",
+    "nhatrang-bun-sua",
+    "nhatrang-vinh-nha-trang",
+    "nhatrang-nem-nuong-ninh-hoa"
+   ],
+   [
+    "nhatrang-hon-chong",
+    "nhatrang-banh-canh-cha-ca",
+    "nhatrang-bien-tran-phu"
+   ]
+  ]
+ },
+ {
+  "id": "nhatrang-3d",
+  "destinationId": "nhatrang",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "nhatrang-thap-ba",
+    "nhatrang-bun-sua",
+    "nhatrang-vinh-nha-trang",
+    "nhatrang-nem-nuong-ninh-hoa"
+   ],
+   [
+    "nhatrang-hon-chong",
+    "nhatrang-banh-canh-cha-ca",
+    "nhatrang-cap-treo-vinpearl"
+   ],
+   [
+    "nhatrang-bien-tran-phu",
+    "nhatrang-hai-san-lac-canh"
+   ]
+  ]
+ },
+ {
+  "id": "nhatrang-4d",
+  "destinationId": "nhatrang",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "nhatrang-thap-ba",
+    "nhatrang-bun-sua",
+    "nhatrang-vinh-nha-trang"
+   ],
+   [
+    "nhatrang-hon-chong",
+    "nhatrang-nem-nuong-ninh-hoa"
+   ],
+   [
+    "nhatrang-cap-treo-vinpearl",
+    "nhatrang-banh-canh-cha-ca"
+   ],
+   [
+    "nhatrang-bien-tran-phu",
+    "nhatrang-hai-san-lac-canh"
+   ]
+  ]
+ },
+ {
+  "id": "quynhon-2d",
+  "destinationId": "quynhon",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "quynhon-eo-gio",
+    "quynhon-banh-xeo-tom-nhay",
+    "quynhon-ky-co",
+    "quynhon-bun-cha-ca"
+   ],
+   [
+    "quynhon-thap-doi",
+    "quynhon-hai-san-be-ham-tu",
+    "quynhon-ghenh-rang"
+   ]
+  ]
+ },
+ {
+  "id": "quynhon-3d",
+  "destinationId": "quynhon",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "quynhon-eo-gio",
+    "quynhon-banh-xeo-tom-nhay",
+    "quynhon-ky-co",
+    "quynhon-bun-cha-ca"
+   ],
+   [
+    "quynhon-thap-doi",
+    "quynhon-hai-san-be-ham-tu",
+    "quynhon-ca-no-ky-co"
+   ],
+   [
+    "quynhon-ghenh-rang",
+    "quynhon-banh-it-la-gai"
+   ]
+  ]
+ },
+ {
+  "id": "quynhon-4d",
+  "destinationId": "quynhon",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "quynhon-eo-gio",
+    "quynhon-banh-xeo-tom-nhay",
+    "quynhon-ky-co"
+   ],
+   [
+    "quynhon-thap-doi",
+    "quynhon-bun-cha-ca"
+   ],
+   [
+    "quynhon-ca-no-ky-co",
+    "quynhon-hai-san-be-ham-tu"
+   ],
+   [
+    "quynhon-ghenh-rang",
+    "quynhon-banh-it-la-gai"
+   ]
+  ]
+ },
+ {
+  "id": "phuquoc-2d",
+  "destinationId": "phuquoc",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "phuquoc-bai-sao",
+    "phuquoc-bun-quay",
+    "phuquoc-dinh-cau",
+    "phuquoc-goi-ca-trich"
+   ],
+   [
+    "phuquoc-suoi-tranh",
+    "phuquoc-nhum-bien-nuong",
+    "phuquoc-nha-tu-phu-quoc"
+   ]
+  ]
+ },
+ {
+  "id": "phuquoc-3d",
+  "destinationId": "phuquoc",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "phuquoc-bai-sao",
+    "phuquoc-bun-quay",
+    "phuquoc-dinh-cau",
+    "phuquoc-goi-ca-trich"
+   ],
+   [
+    "phuquoc-suoi-tranh",
+    "phuquoc-nhum-bien-nuong",
+    "phuquoc-cap-treo-hon-thom"
+   ],
+   [
+    "phuquoc-nha-tu-phu-quoc",
+    "phuquoc-bun-ken"
+   ]
+  ]
+ },
+ {
+  "id": "phuquoc-4d",
+  "destinationId": "phuquoc",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "phuquoc-bai-sao",
+    "phuquoc-bun-quay",
+    "phuquoc-dinh-cau"
+   ],
+   [
+    "phuquoc-suoi-tranh",
+    "phuquoc-goi-ca-trich"
+   ],
+   [
+    "phuquoc-cap-treo-hon-thom",
+    "phuquoc-nhum-bien-nuong"
+   ],
+   [
+    "phuquoc-nha-tu-phu-quoc",
+    "phuquoc-bun-ken"
+   ]
+  ]
+ },
+ {
+  "id": "danang-2d",
+  "destinationId": "danang",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "danang-san-bay-dn",
+    "danang-bai-bien-my-khe",
+    "danang-mi-quang-ech-bep-trang",
+    "danang-cong-vien-apec",
+    "danang-cau-rong"
+   ],
+   [
+    "danang-son-tra",
+    "danang-chua-linh-ung-bai-but",
+    "danang-hai-san-nam-danh",
+    "danang-cho-dem-helio"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "danang-3d",
+  "destinationId": "danang",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "danang-san-bay-dn",
+    "danang-bao-tang-dieu-khac-cham",
+    "danang-bun-cha-ca-ba-lu",
+    "danang-cau-quay-song-han"
+   ],
+   [
+    "danang-ba-na",
+    "danang-com-ga-hong-ngoc",
+    "danang-che-xuan-trang"
+   ],
+   [
+    "danang-ngu-hanh-son",
+    "danang-bai-bien-non-nuoc",
+    "danang-bun-mam-nem",
+    "danang-cho-con"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "danang-4d",
+  "destinationId": "danang",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "danang-ga-da-nang",
+    "danang-cong-vien-apec",
+    "danang-mi-quang-ech-bep-trang",
+    "danang-cau-rong"
+   ],
+   [
+    "danang-ba-na",
+    "danang-banh-canh-ruong-cau-thuan-phuoc"
+   ],
+   [
+    "danang-son-tra",
+    "danang-chua-linh-ung-bai-but",
+    "danang-be-man"
+   ],
+   [
+    "danang-ngu-hanh-son",
+    "danang-banh-xeo-ba-duong",
+    "danang-cho-con",
+    "danang-cho-dem-helio"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "hagiang-2d",
+  "destinationId": "hagiang",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "hagiang-thue-xe-hg",
+    "hagiang-chao-au-tau",
+    "hagiang-cong-troi-quan-ba"
+   ],
+   [
+    "hagiang-dinh-vuong",
+    "hagiang-pho-co-dong-van",
+    "hagiang-thang-co"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "hagiang-3d",
+  "destinationId": "hagiang",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "hagiang-thue-xe-hg",
+    "hagiang-banh-cuon-ba-ha",
+    "hagiang-cong-troi-quan-ba"
+   ],
+   [
+    "hagiang-dinh-vuong",
+    "hagiang-lung-cu",
+    "hagiang-ban-lo-lo-chai",
+    "hagiang-banh-tam-giac-mach"
+   ],
+   [
+    "hagiang-ma-pi-leng",
+    "hagiang-thuyen-nho-que",
+    "hagiang-nha-hang-com-dan-toc-meo-vac"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "hagiang-4d",
+  "destinationId": "hagiang",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "hagiang-thue-xe-hg",
+    "hagiang-bun-cha-ha-giang",
+    "hagiang-cong-troi-quan-ba"
+   ],
+   [
+    "hagiang-dinh-vuong",
+    "hagiang-cho-phien-dong-van",
+    "hagiang-pho-co-dong-van",
+    "hagiang-thang-co"
+   ],
+   [
+    "hagiang-lung-cu",
+    "hagiang-ban-lo-lo-chai",
+    "hagiang-trau-gac-bep"
+   ],
+   [
+    "hagiang-ma-pi-leng",
+    "hagiang-thuyen-nho-que",
+    "hagiang-men-men",
+    "hagiang-nha-hang-com-lam"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "halong-2d",
+  "destinationId": "halong",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "halong-xe-ha-noi-ha-long",
+    "halong-bai-chay",
+    "halong-banh-cuon-cha-muc",
+    "halong-pho-co-bai-chay",
+    "halong-bai-bien-bai-chay"
+   ],
+   [
+    "halong-du-thuyen-1-ngay",
+    "halong-hang-sung-sot",
+    "halong-dao-ti-top",
+    "halong-nha-hang-hong-hanh-3"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "halong-3d",
+  "destinationId": "halong",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "halong-xe-ha-noi-ha-long",
+    "halong-bao-tang-quang-ninh",
+    "halong-hai-san-cho",
+    "halong-nui-bai-tho"
+   ],
+   [
+    "halong-cang-tau-khach-quoc-te-ha-long",
+    "halong-vinh-ha-long",
+    "halong-hang-sung-sot",
+    "halong-sam-bien"
+   ],
+   [
+    "halong-dao-tuan-chau",
+    "halong-cap-treo-nu-hoang",
+    "halong-cau-bai-chay",
+    "halong-cha-muc"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "halong-4d",
+  "destinationId": "halong",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "halong-xe-ha-noi-ha-long",
+    "halong-ben-xe-bai-chay",
+    "halong-banh-mi-chao-cot-5",
+    "halong-bai-bien-bai-chay"
+   ],
+   [
+    "halong-cang-tau-khach-quoc-te-ha-long",
+    "halong-vinh-ha-long",
+    "halong-dao-ti-top",
+    "halong-cafe-nam-phong"
+   ],
+   [
+    "halong-chua-ba-vang",
+    "halong-sam-bien"
+   ],
+   [
+    "halong-bao-tang-quang-ninh",
+    "halong-pho-co-bai-chay",
+    "halong-cha-muc"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "hanoi-2d",
+  "destinationId": "hanoi",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "hanoi-noi-bai",
+    "hanoi-lang-chu-tich-ho-chi-minh",
+    "hanoi-hoang-thanh",
+    "hanoi-pho-cuon-huong-mai",
+    "hanoi-ca-phe-giang-2"
+   ],
+   [
+    "hanoi-ho-guom-2",
+    "hanoi-nha-tho-lon-ha-noi",
+    "hanoi-pho-gia-truyen-bat-dan",
+    "hanoi-kem-trang-tien",
+    "hanoi-dong-xuan",
+    "hanoi-cau-long-bien"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "hanoi-3d",
+  "destinationId": "hanoi",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "hanoi-ga-ha-noi",
+    "hanoi-van-mieu",
+    "hanoi-nha-tu-hoa-lo",
+    "hanoi-banh-mi-tram",
+    "hanoi-pho-duong-tau"
+   ],
+   [
+    "hanoi-ho-tay",
+    "hanoi-chua-tran-quoc",
+    "hanoi-banh-tom-ho-tay",
+    "hanoi-bun-oc-co-hue",
+    "hanoi-bun-cha"
+   ],
+   [
+    "hanoi-ho-guom-2",
+    "hanoi-pho-sach-ha-noi",
+    "hanoi-bun-thang-cau-go",
+    "hanoi-kem-trang-tien",
+    "hanoi-dong-xuan"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "hanoi-4d",
+  "destinationId": "hanoi",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "hanoi-noi-bai",
+    "hanoi-lang-chu-tich-ho-chi-minh",
+    "hanoi-hoang-thanh",
+    "hanoi-pho-cuon-huong-mai",
+    "hanoi-ca-phe-giang-2"
+   ],
+   [
+    "hanoi-van-mieu",
+    "hanoi-nha-tu-hoa-lo",
+    "hanoi-banh-mi-tram",
+    "hanoi-nha-tho-lon-ha-noi",
+    "hanoi-pho-gia-truyen-bat-dan"
+   ],
+   [
+    "hanoi-bao-tang-dan-toc-hoc-viet-nam",
+    "hanoi-cong-vien-thu-le",
+    "hanoi-banh-duc-nong-le-ngoc-han",
+    "hanoi-ho-tay",
+    "hanoi-banh-tom-ho-tay"
+   ],
+   [
+    "hanoi-ho-guom-2",
+    "hanoi-pho-sach-ha-noi",
+    "hanoi-bun-thang-cau-go",
+    "hanoi-kem-trang-tien",
+    "hanoi-dong-xuan",
+    "hanoi-cau-long-bien"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "hue-2d",
+  "destinationId": "hue",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "hue-dai-noi",
+    "hue-cho-dong-ba",
+    "hue-banh-khoai-hong-mai",
+    "hue-cau-truong-tien"
+   ],
+   [
+    "hue-thien-mu",
+    "hue-nha-vuon-an-hien",
+    "hue-banh-canh-nam-pho-thuy",
+    "hue-lang-khai-dinh",
+    "hue-banh-beo"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "hue-3d",
+  "destinationId": "hue",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "hue-dai-noi",
+    "hue-cho-dong-ba",
+    "hue-com-hen",
+    "hue-cau-truong-tien"
+   ],
+   [
+    "hue-lang-huong-thuy-xuan",
+    "hue-chua-tu-hieu",
+    "hue-ho-thuy-tien",
+    "hue-nem-lui-tai-phu",
+    "hue-che-hue"
+   ],
+   [
+    "hue-thien-mu",
+    "hue-nha-vuon-an-hien",
+    "hue-banh-canh-nam-pho-thuy",
+    "hue-lang-minh-mang",
+    "hue-doi-vong-canh"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "hue-4d",
+  "destinationId": "hue",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "hue-dai-noi",
+    "hue-cho-dong-ba",
+    "hue-banh-khoai-hong-mai",
+    "hue-cau-truong-tien"
+   ],
+   [
+    "hue-lang-huong-thuy-xuan",
+    "hue-chua-tu-hieu",
+    "hue-ho-thuy-tien",
+    "hue-nem-lui-tai-phu",
+    "hue-che-hue"
+   ],
+   [
+    "hue-thien-mu",
+    "hue-nha-vuon-an-hien",
+    "hue-banh-canh-nam-pho-thuy",
+    "hue-lang-minh-mang",
+    "hue-doi-vong-canh"
+   ],
+   [
+    "hue-dam-chuon",
+    "hue-bien-thuan-an",
+    "hue-cung-an-dinh",
+    "hue-banh-beo"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "ninhbinh-2d",
+  "destinationId": "ninhbinh",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "ninhbinh-cho-thue-xe-may-ninh-binh",
+    "ninhbinh-trang-an",
+    "ninhbinh-nha-hang-duc-de",
+    "ninhbinh-dong-am-tien"
+   ],
+   [
+    "ninhbinh-hang-mua",
+    "ninhbinh-tam-coc-bich-dong",
+    "ninhbinh-mien-luon",
+    "ninhbinh-hoa-lu"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "ninhbinh-3d",
+  "destinationId": "ninhbinh",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "ninhbinh-cho-thue-xe-may-ninh-binh",
+    "ninhbinh-bai-dinh",
+    "ninhbinh-nha-hang-thang-long",
+    "ninhbinh-hoa-lu"
+   ],
+   [
+    "ninhbinh-hang-mua",
+    "ninhbinh-tam-coc-bich-dong",
+    "ninhbinh-nha-hang-chinh-thu",
+    "ninhbinh-ca-phe-xua"
+   ],
+   [
+    "ninhbinh-thung-nham",
+    "ninhbinh-banh-da-ca-ro-dong"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "ninhbinh-4d",
+  "destinationId": "ninhbinh",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "ninhbinh-cho-thue-xe-may-ninh-binh",
+    "ninhbinh-hoa-lu",
+    "ninhbinh-nha-hang-duc-de",
+    "ninhbinh-dong-am-tien"
+   ],
+   [
+    "ninhbinh-trang-an",
+    "ninhbinh-chookie-s-beer-garden",
+    "ninhbinh-hang-mua"
+   ],
+   [
+    "ninhbinh-vuon-quoc-gia-cuc-phuong",
+    "ninhbinh-nha-hang-thang-long",
+    "ninhbinh-dam-van-long"
+   ],
+   [
+    "ninhbinh-nha-tho-da-phat-diem",
+    "ninhbinh-banh-da-ca-ro-dong"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "sapa-2d",
+  "destinationId": "sapa",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "sapa-xe-ha-noi-sapa",
+    "sapa-pho-bo-sapa"
+   ],
+   [
+    "sapa-nuong-cho-dem"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "sapa-3d",
+  "destinationId": "sapa",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "sapa-xe-ha-noi-sapa",
+    "sapa-a-phu"
+   ],
+   [
+    "sapa-cong-ca-phe"
+   ],
+   [
+    "sapa-thac-bac",
+    "sapa-lau-ca-hoi"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "sapa-4d",
+  "destinationId": "sapa",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "sapa-xe-ha-noi-sapa",
+    "sapa-pho-bo-sapa"
+   ],
+   [
+    "sapa-cap-treo-fansipan",
+    "sapa-a-phu"
+   ],
+   [
+    "sapa-com-lam"
+   ],
+   [
+    "sapa-thac-bac",
+    "sapa-cong-ca-phe"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "puluong-2d",
+  "destinationId": "puluong",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "puluong-ban-don",
+    "puluong-culture-pu-luong",
+    "puluong-na-co-nhan-oi"
+   ],
+   [
+    "puluong-ban-hieu",
+    "puluong-nha-hang-ly-van-2",
+    "puluong-cho-pho-doan"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "puluong-3d",
+  "destinationId": "puluong",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "puluong-ban-don",
+    "puluong-culture-pu-luong"
+   ],
+   [
+    "puluong-khu-bao-ton-thien-nhien-pu-luong",
+    "puluong-ban-kho-muong",
+    "puluong-naha-view-restaurant-and-homestay"
+   ],
+   [
+    "puluong-ban-hieu",
+    "puluong-nha-hang-ly-van-2"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "puluong-4d",
+  "destinationId": "puluong",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "puluong-ban-don",
+    "puluong-culture-pu-luong"
+   ],
+   [
+    "puluong-khu-bao-ton-thien-nhien-pu-luong",
+    "puluong-naha-view-restaurant-and-homestay"
+   ],
+   [
+    "puluong-ban-kho-muong",
+    "puluong-na-co-nhan-oi"
+   ],
+   [
+    "puluong-ban-hieu",
+    "puluong-nha-hang-hung-phat",
+    "puluong-cho-pho-doan"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "taxua-2d",
+  "destinationId": "taxua",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "taxua-ta-sua-s-stories-coffee-and-workshop",
+    "taxua-mam-xoi-xim-vang",
+    "taxua-ruong-cafe-ta-xua"
+   ],
+   [
+    "taxua-thien-duong-may-ta-xua",
+    "taxua-thao-coffee-ta-xua",
+    "taxua-cay-co-don-ta-xua"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "taxua-3d",
+  "destinationId": "taxua",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "taxua-ta-sua-s-stories-coffee-and-workshop",
+    "taxua-mam-xoi-xim-vang"
+   ],
+   [
+    "taxua-thien-duong-may-ta-xua",
+    "taxua-thao-coffee-ta-xua",
+    "taxua-cay-co-don-ta-xua"
+   ],
+   [
+    "taxua-ruong-cafe-ta-xua",
+    "taxua-tiem-ca-phe-mi-oi"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "taxua-4d",
+  "destinationId": "taxua",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "taxua-ta-sua-s-stories-coffee-and-workshop",
+    "taxua-mam-xoi-xim-vang"
+   ],
+   [
+    "taxua-thien-duong-may-ta-xua",
+    "taxua-thao-coffee-ta-xua"
+   ],
+   [
+    "taxua-nui-phu-chiem-ban",
+    "taxua-ruong-cafe-ta-xua"
+   ],
+   [
+    "taxua-cay-co-don-ta-xua",
+    "taxua-tiem-ca-phe-mi-oi"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "tayninh-2d",
+  "destinationId": "tayninh",
+  "days": 2,
+  "dayPlaceIds": [
+   [
+    "tayninh-nui-ba-den",
+    "tayninh-chua-hang",
+    "tayninh-nha-hang-thu-thao"
+   ],
+   [
+    "tayninh-toa-thanh-tay-ninh",
+    "tayninh-quan-an-chay-phuc-tam",
+    "tayninh-xien-que-pho"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "tayninh-3d",
+  "destinationId": "tayninh",
+  "days": 3,
+  "dayPlaceIds": [
+   [
+    "tayninh-toa-thanh-tay-ninh",
+    "tayninh-quan-an-chay-phuc-tam"
+   ],
+   [
+    "tayninh-nui-ba-den",
+    "tayninh-dong-thanh-long",
+    "tayninh-nha-hang-sinh-thai-lac-vien"
+   ],
+   [
+    "tayninh-chua-hang",
+    "tayninh-quan-an-gia-dinh-tre-xanh"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ },
+ {
+  "id": "tayninh-4d",
+  "destinationId": "tayninh",
+  "days": 4,
+  "dayPlaceIds": [
+   [
+    "tayninh-toa-thanh-tay-ninh",
+    "tayninh-quan-an-chay-phuc-tam"
+   ],
+   [
+    "tayninh-nui-ba-den",
+    "tayninh-chua-hang",
+    "tayninh-nha-hang-thu-thao"
+   ],
+   [
+    "tayninh-nui-phung",
+    "tayninh-xien-que-pho"
+   ],
+   [
+    "tayninh-dong-thanh-long",
+    "tayninh-nha-hang-sinh-thai-lac-vien"
+   ]
+  ],
+  "updatedAt": "2026-12-17"
+ }
+]

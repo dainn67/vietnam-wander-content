@@ -1,14 +1,23 @@
 """Paths, keys and the values the app accepts."""
 import json
 import os
+from collections.abc import Mapping
 from dataclasses import dataclass
 from pathlib import Path
 
 TOOL_ROOT = Path(__file__).resolve().parents[1]
-# The app checkout; override with VW_APP=/path/to/vietnam-wander.
-APP = Path(os.environ.get("VW_APP", TOOL_ROOT.parent / "vietnam-wander"))
-MOCK_DIR = APP / "assets" / "mock"
+# The source of truth: the catalog files the app reads, plus photos.
+DATA_DIR = TOOL_ROOT / "data"
+# What GitHub Pages serves (built by `content.py publish`).
+PUBLIC_DIR = TOOL_ROOT / "public"
 OUT_DIR = TOOL_ROOT / "out"
+
+
+def bundled_images(data_dir: Path = DATA_DIR) -> set[str]:
+    """Photos built into the app (`images/places/pho.jpg`, …), listed in
+    data/bundled_images.txt."""
+    text = (data_dir / "bundled_images.txt").read_text(encoding="utf-8")
+    return {line.strip() for line in text.splitlines() if line.strip()}
 
 # Photos packaged with the app (assets/images/places/<name>.jpg); same list
 # as PlaceDiscovery.photos in the app.
@@ -58,9 +67,11 @@ def _read(path: Path) -> dict:
         return {}
 
 
-def load_keys(app: Path = APP, tool_root: Path = TOOL_ROOT) -> Keys:
-    """Tool's own env.json wins over the app's env.json. Missing keys are ''."""
-    app_env, tool_env = _read(app / "env.json"), _read(tool_root / "env.json")
-    gemini = tool_env.get("GEMINI_TOOL_KEY") or app_env.get("GEMINI_API_KEY") or ""
-    maptiler = tool_env.get("MAPTILER_KEY") or app_env.get("MAPTILER_KEY") or ""
+def load_keys(env: Mapping[str, str] = os.environ, tool_root: Path = TOOL_ROOT) -> Keys:
+    """Environment first, then a git-ignored env.json beside the tool.
+    Missing keys are ''. Only the Gemini commands need them."""
+    file = _read(tool_root / "env.json")
+    gemini = (env.get("GEMINI_API_KEY") or file.get("GEMINI_API_KEY")
+              or file.get("GEMINI_TOOL_KEY") or "")
+    maptiler = env.get("MAPTILER_KEY") or file.get("MAPTILER_KEY") or ""
     return Keys(gemini=gemini, maptiler=maptiler)

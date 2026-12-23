@@ -6,7 +6,7 @@ from wander_content.catalog_io import load
 from wander_content.gemini import Answer
 from wander_content.trends import build_trends, month_trends
 
-BASE = load(config.MOCK_DIR)
+BASE = load(config.DATA_DIR)
 
 
 class FakeGemini:

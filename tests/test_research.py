@@ -11,7 +11,7 @@ from wander_content.merge import Staged
 from wander_content import research
 from wander_content.research import fix_template, fit_description
 
-BASE = load(config.MOCK_DIR)
+BASE = load(config.DATA_DIR)
 DALAT = BASE.destination("dalat")
 
 

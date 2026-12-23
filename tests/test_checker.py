@@ -4,7 +4,7 @@ from wander_content import config
 from wander_content.catalog_io import load
 from wander_content.checker import check
 
-BASE = load(config.MOCK_DIR)
+BASE = load(config.DATA_DIR)
 
 
 def place(c, pid):

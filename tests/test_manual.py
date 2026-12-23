@@ -8,7 +8,11 @@ from wander_content.catalog_io import load
 from wander_content.geocode import Hit
 from wander_content.manual import stage_research
 
-BASE = load(config.MOCK_DIR)
+BASE = load(config.DATA_DIR)
+# The research below adds Pù Luông as new; the real catalog has it since
+# December 2026, so it is taken out here.
+BASE.destinations = [d for d in BASE.destinations if d["id"] != "puluong"]
+BASE.places = [p for p in BASE.places if p.get("destinationId") != "puluong"]
 DESC = "Một nơi có thật ở Pù Luông, được nhiều bạn trẻ ghé khi trekking qua các bản và ruộng bậc thang."
 
 
