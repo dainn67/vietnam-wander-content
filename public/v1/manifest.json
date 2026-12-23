@@ -1,0 +1,9 @@
+{
+ "schema": 1,
+ "version": "2026-12-a",
+ "minAppBuild": 10,
+ "catalog": "catalog-2026-12-a.json",
+ "sha256": "1bafcb6dd15368bc85f010292b9c34e8dc75aee1d33dff01540e46c74a38e283",
+ "bytes": 215802,
+ "publishedAt": "2026-12-23T10:57:49Z"
+}
