@@ -6,6 +6,7 @@ from pathlib import Path
 
 from . import config
 from .catalog_io import Catalog, haversine_km
+from .photos import CREDIT_FIELDS, license_name
 from .text import similar_names, town_words
 
 ID_RE = re.compile(r"^[a-z0-9-]{3,80}$")
@@ -45,7 +46,8 @@ def expected_level(kind: str, price: int) -> int:
 
 
 def check(new: Catalog, old: Catalog, changed_ids: set[str],
-          bundled: set[str] | None = None) -> CheckResult:
+          bundled: set[str] | None = None, published_ids: set[str] = frozenset(),
+          data_dir: Path = config.DATA_DIR) -> CheckResult:
     images = config.bundled_images() if bundled is None else bundled
     r = CheckResult()
     err, warn = r.errors.append, r.warnings.append
@@ -91,6 +93,29 @@ def check(new: Catalog, old: Catalog, changed_ids: set[str],
     for p in old.places:
         if p["id"] not in new_place_ids:
             err(f"{p['id']}: place missing (published ids must stay)")
+    for pid in sorted(set(published_ids) - new_dest_ids - new_place_ids):
+        err(f"{pid}: published id missing (published ids must stay)")
+
+    # Photos: every reference exists, every photo has its file and a credit
+    # with a license that allows reuse.
+    for rec in new.destinations + new.places:
+        ref = rec.get("photo")
+        if ref is not None and (not isinstance(ref, str) or ref not in new.photos):
+            err(f"{rec.get('id', '?')}: photo {ref!r} not in photos")
+    for photo_id, c in new.photos.items():
+        if not isinstance(c, dict):
+            err(f"photo {photo_id}: not an object")
+            continue
+        missing = [k for k in CREDIT_FIELDS if not isinstance(c.get(k), (str, int)) or c.get(k) in ("", None)]
+        # Public-domain photos may have no license link.
+        missing = [k for k in missing if not (k == "licenseUrl" and isinstance(c.get(k), str))]
+        if missing:
+            err(f"photo {photo_id}: credit field(s) {', '.join(missing)} missing")
+        if license_name(str(c.get("license", ""))) is None:
+            err(f"photo {photo_id}: license {c.get('license')!r} not allowed")
+        path = c.get("path")
+        if isinstance(path, str) and not (data_dir / path).is_file():
+            err(f"photo {photo_id}: file {path} missing")
 
     dests = {}
     for d in new.destinations:

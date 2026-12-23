@@ -13,6 +13,14 @@ PUBLIC_DIR = TOOL_ROOT / "public"
 OUT_DIR = TOOL_ROOT / "out"
 
 
+def published_ids(data_dir: Path = DATA_DIR) -> set[str]:
+    """Every destination and place id ever published (never removed)."""
+    f = data_dir / "published_ids.txt"
+    if not f.exists():
+        return set()
+    return {line.strip() for line in f.read_text(encoding="utf-8").splitlines() if line.strip()}
+
+
 def bundled_images(data_dir: Path = DATA_DIR) -> set[str]:
     """Photos built into the app (`images/places/pho.jpg`, …), listed in
     data/bundled_images.txt."""

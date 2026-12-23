@@ -1,4 +1,5 @@
-"""Reads and writes the app's assets/mock/*.json."""
+"""Reads and writes the catalog files in data/ (the app's assets/mock
+format) plus photos.json."""
 import copy
 import json
 import math
@@ -16,6 +17,8 @@ class Catalog:
     weather: dict = field(default_factory=dict)
     trends: dict = field(default_factory=dict)
     prep_todos: dict = field(default_factory=dict)
+    # photo id -> {path, width, height, title, author, license, licenseUrl, source}
+    photos: dict = field(default_factory=dict)
 
     def copy(self) -> "Catalog":
         return copy.deepcopy(self)
@@ -32,12 +35,14 @@ def load(mock_dir: Path) -> Catalog:
         name: json.loads((mock_dir / f"{name}.json").read_text(encoding="utf-8"))
         for name in FILES
     }
+    photos = mock_dir / "photos.json"
+    data["photos"] = json.loads(photos.read_text(encoding="utf-8")) if photos.exists() else {}
     return Catalog(**data)
 
 
 def save(c: Catalog, mock_dir: Path) -> None:
     mock_dir.mkdir(parents=True, exist_ok=True)
-    for name in FILES:
+    for name in FILES + ["photos"]:
         text = json.dumps(getattr(c, name), ensure_ascii=False, indent=1)
         (mock_dir / f"{name}.json").write_text(text + "\n", encoding="utf-8")
 

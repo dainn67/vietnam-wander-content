@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 
+from . import config
 from .catalog_io import Catalog, load, save
 from .checker import CheckResult, check
 from .merge import Staged, merge
@@ -26,7 +27,7 @@ def merged(mock_dir: Path, out_dir: Path, today: str) -> tuple[Catalog, Catalog,
 def import_all(mock_dir: Path, out_dir: Path, today: str, write: bool = True,
                bundled: set[str] | None = None) -> CheckResult:
     old, new, changed = merged(mock_dir, out_dir, today)
-    r = check(new, old, changed, bundled)
+    r = check(new, old, changed, bundled, published_ids=config.published_ids(mock_dir), data_dir=mock_dir)
     if r.ok and write:
         save(new, mock_dir)
     return r
