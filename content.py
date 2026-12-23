@@ -33,14 +33,15 @@ def cmd_stage(args) -> int:
     from wander_content.catalog_io import load
     from wander_content.geocode import Pinner
     from wander_content.manual import stage_research, stage_trend_month
-    catalog = load(config.DATA_DIR)
+    data, out_dir = args.data or config.DATA_DIR, args.out or config.OUT_DIR
+    catalog = load(data)
     pinner = Pinner.default(config.load_keys().maptiler)
-    config.OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out_dir.mkdir(parents=True, exist_ok=True)
     for path in args.files:
         with open(path, encoding="utf-8") as f:
             data = json.load(f)
         if "month" in data:
-            out = config.OUT_DIR / "trends.json"
+            out = out_dir / "trends.json"
             current = json.loads(out.read_text(encoding="utf-8")) if out.exists() else catalog.trends
             out.write_text(json.dumps(stage_trend_month(data, current), ensure_ascii=False, indent=1),
                            encoding="utf-8")
@@ -49,10 +50,11 @@ def cmd_stage(args) -> int:
         s = stage_research(data, catalog, pinner)
         lines = s.report if s else [f"## {path}", "- Không ghi được"]
         if s:
-            (config.OUT_DIR / f"{s.destination['id']}.json").write_text(s.to_json(), encoding="utf-8")
+            (out_dir / f"{s.destination['id']}.json").write_text(s.to_json(), encoding="utf-8")
             print(f"{path}: {s.destination['id']}, {len(s.places)} nơi")
-        with (config.OUT_DIR / "report.md").open("a", encoding="utf-8") as f:
+        with (out_dir / "report.md").open("a", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n\n")
+    print(f"Đọc {out_dir / 'report.md'}, sửa ghim hoặc bỏ nơi sai, rồi chạy: python3 content.py check")
     return 0
 
 
@@ -141,12 +143,22 @@ def cmd_trends(args) -> int:
 
 def cmd_check(args, write: bool) -> int:
     from wander_content.importer import import_all
-    r = import_all(config.DATA_DIR, config.OUT_DIR, _today(), write=write)
+    data, out_dir = args.data or config.DATA_DIR, args.out or config.OUT_DIR
+    out_dir.mkdir(parents=True, exist_ok=True)
+    r = import_all(data, out_dir, _today(), write=write)
     _print_result(r)
     if not r.ok:
-        print("Không ghi gì vào app." if write else "Sửa lỗi trước khi import.")
+        print("Không ghi gì vào data/." if write else "Sửa lỗi trước khi import.")
         return 1
-    print(f"Đã ghi vào {config.DATA_DIR}" if write else "Ổn, có thể import.")
+    if not write:
+        print("Ổn, có thể import: python3 content.py import")
+        return 0
+    # Staged files are done: moved aside so a later import doesn't apply them again.
+    done = out_dir / "imported" / _today()
+    done.mkdir(parents=True, exist_ok=True)
+    for f in list(out_dir.glob("*.json")) + list(out_dir.glob("report.md")):
+        f.replace(done / f.name)
+    print(f"Đã ghi vào {data}. Tiếp theo: python3 content.py photos")
     return 0
 
 
@@ -162,7 +174,8 @@ def main(argv: list[str] | None = None) -> int:
     t = sub.add_parser("trends", help="12 months of trends into out/trends.json")
     t.add_argument("--no-search", action="store_true")
     st = sub.add_parser("stage", help="stage research written by hand (no Gemini) into out/")
-    st.add_argument("files", nargs="+", help="research JSON files (see wander_content/manual.py)")
+    st.add_argument("files", nargs="+", help="research JSON files (see research/README.md)")
+    hidden = argparse.SUPPRESS  # path overrides, used by the tests
     ph = sub.add_parser("photos", help="find free Commons photos (with credits) for places without one")
     ph.add_argument("--limit", type=int, default=60, help="most searches this run")
     ph.add_argument("--set", nargs=2, metavar=("ID", "FILE"), help='use this Commons file for one id, e.g. --set sapa "File:Sa Pa.jpg"')
@@ -173,8 +186,11 @@ def main(argv: list[str] | None = None) -> int:
         x = sub.add_parser(name, help=text)
         x.add_argument("--data", type=Path, help=argparse.SUPPRESS)
         x.add_argument("--public", type=Path, help=argparse.SUPPRESS)
-    sub.add_parser("check", help="check staged data merged with the app's data")
-    sub.add_parser("import", help="check, then write into data/")
+    ck = sub.add_parser("check", help="check staged data (out/) merged with data/")
+    im = sub.add_parser("import", help="check, then write into data/")
+    for x in (st, ck, im):
+        x.add_argument("--data", type=Path, help=hidden)
+        x.add_argument("--out", type=Path, help=hidden)
     args = p.parse_args(argv)
     if args.cmd == "build":
         return cmd_build(args)

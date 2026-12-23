@@ -6,6 +6,9 @@ no installs.
 
 Design: `../vietnam-wander/docs/superpowers/specs/2026-12-17-content-tool-design.md`
 
+**Monthly update: follow [AGENTS.md](AGENTS.md)** (written for an AI agent,
+readable by people).
+
 ## Keys
 
 Only the Gemini commands (`build`, `trends`) need keys: `GEMINI_API_KEY`
@@ -20,6 +23,10 @@ Only the Gemini commands (`build`, `trends`) need keys: `GEMINI_API_KEY`
     python3 content.py trends                 # 12 months → out/trends.json
     python3 content.py check                  # check out/ merged with data/
     python3 content.py import                 # check, then write data/
+    python3 content.py stage research/2027-01/*.json   # hand-written research → out/
+    python3 content.py photos                 # free Commons photos with credits
+    python3 content.py publish                # versioned bundle → public/v1
+    python3 content.py diff                   # what changed since the last publish
 
 Read `out/report.md` before importing.
 
