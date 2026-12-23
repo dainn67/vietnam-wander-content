@@ -90,6 +90,29 @@ def cmd_photos(args) -> int:
     return 0
 
 
+def cmd_publish(args) -> int:
+    from datetime import date
+    from wander_content.catalog_io import load
+    from wander_content.checker import check
+    from wander_content.publish import publish
+    data, public = args.data or config.DATA_DIR, args.public or config.PUBLIC_DIR
+    c = load(data)
+    r = check(c, c, set(), published_ids=config.published_ids(data), data_dir=data)
+    _print_result(r)
+    if not r.ok:
+        print("Không xuất bản: sửa lỗi trước.")
+        return 1
+    version = publish(data, public, date.today())
+    print(f"Đã ghi {public / 'v1'}: phiên bản {version}. Chạy diff, rồi đưa báo cáo cho người phát triển.")
+    return 0
+
+
+def cmd_diff(args) -> int:
+    from wander_content.publish import diff
+    print("\n".join(diff(args.data or config.DATA_DIR, args.public or config.PUBLIC_DIR)))
+    return 0
+
+
 def _print_result(r) -> None:
     for w in r.warnings:
         print(f"cảnh báo: {w}")
@@ -145,6 +168,11 @@ def main(argv: list[str] | None = None) -> int:
     ph.add_argument("--set", nargs=2, metavar=("ID", "FILE"), help='use this Commons file for one id, e.g. --set sapa "File:Sa Pa.jpg"')
     ph.add_argument("--clear", metavar="ID", help="drop the photo of one id (back to the built-in one)")
     ph.add_argument("--data", type=Path, help=argparse.SUPPRESS)
+    for name, text in (("publish", "check data/, then write the versioned bundle into public/v1"),
+                       ("diff", "what data/ changes compared with the published version")):
+        x = sub.add_parser(name, help=text)
+        x.add_argument("--data", type=Path, help=argparse.SUPPRESS)
+        x.add_argument("--public", type=Path, help=argparse.SUPPRESS)
     sub.add_parser("check", help="check staged data merged with the app's data")
     sub.add_parser("import", help="check, then write into data/")
     args = p.parse_args(argv)
@@ -156,6 +184,10 @@ def main(argv: list[str] | None = None) -> int:
         return cmd_trends(args)
     if args.cmd == "photos":
         return cmd_photos(args)
+    if args.cmd == "publish":
+        return cmd_publish(args)
+    if args.cmd == "diff":
+        return cmd_diff(args)
     return cmd_check(args, write=args.cmd == "import")
 
 
