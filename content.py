@@ -2,6 +2,7 @@
 """Vietnam Wander content tool. See README.md."""
 import argparse
 import sys
+from pathlib import Path
 
 from wander_content import config
 
@@ -55,6 +56,40 @@ def cmd_stage(args) -> int:
     return 0
 
 
+def cmd_photos(args) -> int:
+    from wander_content import commons
+    from wander_content.catalog_io import load, save
+    from wander_content.photos import fill
+    data = args.data or config.DATA_DIR
+    c = load(data)
+    from wander_content.photos import COVER_WIDTH, clear_photo, set_photo
+    if args.clear:
+        clear_photo(c, data, args.clear)
+        save(c, data)
+        print(f"{args.clear}: dùng lại ảnh có sẵn trong app")
+        return 0
+    if args.set:
+        record_id, title = args.set
+        cand = commons.file_info(title, COVER_WIDTH if c.destination(record_id) else 800)
+        if cand is None:
+            sys.exit(f"Không tìm thấy {title} (phải là ảnh JPEG trên Commons)")
+        try:
+            line = set_photo(c, data, record_id, cand, download=commons.download)
+        except (KeyError, ValueError) as e:
+            sys.exit(f"Không dùng được: {e}")
+        save(c, data)
+        print(line)
+        return 0
+    report = fill(c, data, find=lambda q, w: commons.search(q, w), download=commons.download,
+                  limit=args.limit)
+    save(c, data)
+    print("\n".join(report) or "Mọi nơi đều đã có ảnh.")
+    config.OUT_DIR.mkdir(parents=True, exist_ok=True)
+    with (config.OUT_DIR / "report.md").open("a", encoding="utf-8") as f:
+        f.write("## Ảnh\n" + "\n".join(report) + "\n\n")
+    return 0
+
+
 def _print_result(r) -> None:
     for w in r.warnings:
         print(f"cảnh báo: {w}")
@@ -105,6 +140,11 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("--no-search", action="store_true")
     st = sub.add_parser("stage", help="stage research written by hand (no Gemini) into out/")
     st.add_argument("files", nargs="+", help="research JSON files (see wander_content/manual.py)")
+    ph = sub.add_parser("photos", help="find free Commons photos (with credits) for places without one")
+    ph.add_argument("--limit", type=int, default=60, help="most searches this run")
+    ph.add_argument("--set", nargs=2, metavar=("ID", "FILE"), help='use this Commons file for one id, e.g. --set sapa "File:Sa Pa.jpg"')
+    ph.add_argument("--clear", metavar="ID", help="drop the photo of one id (back to the built-in one)")
+    ph.add_argument("--data", type=Path, help=argparse.SUPPRESS)
     sub.add_parser("check", help="check staged data merged with the app's data")
     sub.add_parser("import", help="check, then write into data/")
     args = p.parse_args(argv)
@@ -114,6 +154,8 @@ def main(argv: list[str] | None = None) -> int:
         return cmd_stage(args)
     if args.cmd == "trends":
         return cmd_trends(args)
+    if args.cmd == "photos":
+        return cmd_photos(args)
     return cmd_check(args, write=args.cmd == "import")
 
 
