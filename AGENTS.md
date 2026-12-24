@@ -40,12 +40,17 @@ exact pins, short Vietnamese descriptions and free photos with credits.
    `python3 content.py photos --set <id> "File:<Commons file name>.jpg"` or
    `python3 content.py photos --clear <id>`.
 6. **Check again**: `python3 content.py check`
-7. **Publish**: `python3 content.py publish` (refuses on any error).
-8. **Report**: `python3 content.py diff` shows what changed. Show the
-   developer: the new version, new destinations and places, changed trends,
-   new photos, and anything you were unsure about.
+7. **Report**: `python3 content.py diff` shows what would change against
+   the live version. Show the developer: new destinations and places,
+   changed trends, new photos, and anything you were unsure about. Drop or
+   fix whatever they reject (before publishing, nothing is promised yet).
+8. **Publish**: `python3 content.py publish` (refuses on any error). Tell
+   the developer the new version.
 9. **After their OK**: `git add -A && git commit -m "content <version>"`
    and `git push`. GitHub Pages serves it within a few minutes.
+   Changed their mind before the push? Undo the publish with
+   `git restore data/published_ids.txt public/ && git clean -fd public/`,
+   fix, and go back to step 7.
 
 ## Adding one place or destination on request
 

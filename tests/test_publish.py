@@ -37,6 +37,22 @@ class PublishTest(unittest.TestCase):
         self.assertEqual(next_version(DAY, ["2027-01-a"]), "2027-01-b")
         self.assertEqual(next_version(DAY, ["2026-12-c", "2027-01-a", "2027-01-b"]), "2027-01-c")
 
+    def test_next_version_follows_highest_letter(self):
+        # After pruning, a and b are gone; the next one still sorts last.
+        self.assertEqual(next_version(DAY, ["2027-01-c", "2027-01-d", "2027-01-e"]), "2027-01-f")
+
+    def test_next_version_refuses_when_not_newer(self):
+        with self.assertRaises(ValueError):
+            next_version(date(2026, 12, 1), ["2027-01-a"])
+
+    def test_fifth_publish_in_a_month_stays_newest(self):
+        versions = [publish(self.data, self.public, DAY) for _ in range(5)]
+        self.assertEqual(versions, sorted(versions))
+        self.assertEqual(len(set(versions)), 5)
+        m = self.manifest()
+        self.assertEqual(m["version"], versions[-1])
+        self.assertTrue(self.v1(m["catalog"]).exists())
+
     def test_manifest_matches_catalog(self):
         v = publish(self.data, self.public, DAY)
         m = self.manifest()

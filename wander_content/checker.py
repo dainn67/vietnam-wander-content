@@ -74,8 +74,8 @@ def check(new: Catalog, old: Catalog, changed_ids: set[str],
             seen.add(rid)
             if not ID_RE.match(rid):
                 err(f"{rid}: {label} id must match [a-z0-9-]{{3,80}}")
-            if rid.startswith("ai-"):
-                err(f"{rid}: ids starting with ai- are reserved for the app")
+            if rid.startswith("ai-") or "-ai-" in rid:
+                err(f"{rid}: ids starting with ai- or containing -ai- are reserved for the app")
 
     def is_nfc(s: str) -> bool:
         return unicodedata.is_normalized("NFC", s)

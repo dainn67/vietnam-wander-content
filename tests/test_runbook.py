@@ -48,6 +48,11 @@ class RunbookTest(unittest.TestCase):
         self.assertTrue({"stage", "check", "import", "photos", "publish", "diff"} <= used)
         self.assertEqual(used - subcommands(), set())
 
+    def test_report_comes_before_publish(self):
+        text = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
+        self.assertLess(text.index("python3 content.py diff"), text.index("python3 content.py publish"))
+        self.assertIn("git restore data/published_ids.txt public/", text)
+
     def test_claude_and_gemini_point_to_agents(self):
         for name in ("CLAUDE.md", "GEMINI.md"):
             self.assertIn("AGENTS.md", (ROOT / name).read_text(encoding="utf-8"))

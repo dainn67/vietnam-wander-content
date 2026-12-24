@@ -105,7 +105,7 @@ def cmd_publish(args) -> int:
         print("Không xuất bản: sửa lỗi trước.")
         return 1
     version = publish(data, public, date.today())
-    print(f"Đã ghi {public / 'v1'}: phiên bản {version}. Chạy diff, rồi đưa báo cáo cho người phát triển.")
+    print(f"Đã ghi {public / 'v1'}: phiên bản {version}. Chờ người phát triển đồng ý rồi mới commit và push.")
     return 0
 
 

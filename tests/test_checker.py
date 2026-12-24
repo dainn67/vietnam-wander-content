@@ -99,6 +99,13 @@ class CheckerTest(unittest.TestCase):
         self.new.places.append(p)
         self.assertError("ai-")
 
+    def test_ai_infix(self):
+        p = dict(place(self.new, "dalat-banh-can-nha-chung"))
+        p["id"], p["name"] = "dalat-ai-quan-x", "Quán Xyz"
+        p["lat"] += 0.01
+        self.new.places.append(p)
+        self.assertError("-ai-")
+
     def test_bad_id_chars(self):
         p = dict(place(self.new, "dalat-banh-can-nha-chung"))
         p["id"], p["name"] = "Dalat_X", "Quán Xyz"

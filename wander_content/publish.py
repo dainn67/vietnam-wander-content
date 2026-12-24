@@ -13,13 +13,20 @@ KEEP = 3
 
 
 def next_version(today: date, existing: list[str]) -> str:
-    """`YYYY-MM-<letter>`: the next free letter this month."""
+    """`YYYY-MM-<letter>`: the letter after the highest one used this month,
+    so the new version always sorts after every existing one (apps compare
+    versions as text). Raises if it would not be newer."""
     month = today.strftime("%Y-%m")
-    used = {v.rsplit("-", 1)[1] for v in existing if v.startswith(month + "-")}
-    for letter in "abcdefghijklmnopqrstuvwxyz":
-        if letter not in used:
-            return f"{month}-{letter}"
-    raise ValueError(f"more than 26 versions in {month}")
+    used = [v.rsplit("-", 1)[1] for v in existing if v.startswith(month + "-")]
+    letters = "abcdefghijklmnopqrstuvwxyz"
+    nxt = letters.index(max(used)) + 1 if used else 0
+    if nxt >= len(letters):
+        raise ValueError(f"more than 26 versions in {month}")
+    version = f"{month}-{letters[nxt]}"
+    latest = max(existing, default="")
+    if version <= latest:
+        raise ValueError(f"{version} is not newer than the published {latest}")
+    return version
 
 
 def _versions(v1: Path) -> list[str]:
