@@ -1,6 +1,5 @@
 import json
 import re
-import shutil
 import tempfile
 import unittest
 from datetime import date
@@ -8,6 +7,7 @@ from pathlib import Path
 from unittest import mock
 
 import content
+from tests.photo_free import copy_data
 from wander_content import config
 from wander_content.catalog_io import load
 
@@ -66,8 +66,7 @@ class RunbookTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
             data, out, public = root / "data", root / "out", root / "public"
-            shutil.copytree(config.DATA_DIR, data, ignore=shutil.ignore_patterns("photos"))
-            (data / "photos.json").write_text("{}")
+            copy_data(data)
             (data / "published_ids.txt").write_text("")
             research = json.loads((ROOT / "research/2026-12-trekking/taxua.json").read_text(encoding="utf-8"))
             research["destination"]["name"] = "Bản Mẫu Thử"

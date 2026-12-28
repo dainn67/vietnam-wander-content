@@ -140,7 +140,8 @@
    "văn hoá",
    "chill"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "hanoi-ho-guom-13d7369c"
  },
  {
   "id": "hanoi-van-mieu",
@@ -162,7 +163,8 @@
   "outdoor": true,
   "address": "Số 58 phố Quốc Tử Giám, phường Văn Miếu, quận Đống Đa",
   "category": "Di tích lịch sử",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-van-mieu-a6bc2d23"
  },
  {
   "id": "hanoi-hoang-thanh",
@@ -184,7 +186,8 @@
   "outdoor": true,
   "address": "Số 19C phố Hoàng Diệu, phường Điện Biên, quận Ba Đình",
   "category": "Di tích lịch sử",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-hoang-thanh-028f8305"
  },
  {
   "id": "hanoi-dong-xuan",
@@ -207,7 +210,8 @@
   "outdoor": false,
   "address": "Phố Đồng Xuân, phường Đồng Xuân, quận Hoàn Kiếm",
   "category": "Chợ",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-dong-xuan-17cf1f67"
  },
  {
   "id": "hanoi-xich-lo",
@@ -391,7 +395,8 @@
   "outdoor": true,
   "address": "Thôn Cát Cát, xã San Sả Hồ, thị xã Sa Pa",
   "category": "Điểm tham quan",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "sapa-cat-cat-8e025902"
  },
  {
   "id": "sapa-muong-hoa",
@@ -414,7 +419,8 @@
   "outdoor": true,
   "address": "Xã Mường Hoa, thị xã Sa Pa",
   "category": "Điểm tham quan",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "sapa-muong-hoa-99c88da9"
  },
  {
   "id": "sapa-thac-bac",
@@ -437,7 +443,8 @@
   "outdoor": true,
   "address": "Quốc lộ 4D, xã San Sả Hồ, thị xã Sa Pa",
   "category": "Điểm tham quan",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "sapa-thac-bac-e5a7c9d9"
  },
  {
   "id": "sapa-o-quy-ho",
@@ -460,7 +467,8 @@
   "outdoor": true,
   "address": "Quốc lộ 4D, thị xã Sa Pa",
   "category": "Điểm tham quan",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "sapa-o-quy-ho-3e8523ec"
  },
  {
   "id": "sapa-cap-treo-fansipan",
@@ -641,7 +649,8 @@
    "núi",
    "phượt"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "hagiang-ma-pi-leng-22534112"
  },
  {
   "id": "hagiang-lung-cu",
@@ -664,7 +673,8 @@
   "outdoor": true,
   "address": "Xã Lũng Cú, huyện Đồng Văn, Hà Giang",
   "category": "Danh thắng",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hagiang-lung-cu-7b394b4a"
  },
  {
   "id": "hagiang-dinh-vuong",
@@ -683,7 +693,8 @@
   "tags": [
    "văn hoá"
   ],
-  "outdoor": false
+  "outdoor": false,
+  "photo": "hagiang-dinh-vuong-19c11591"
  },
  {
   "id": "hagiang-pho-co-dong-van",
@@ -706,7 +717,8 @@
   "outdoor": true,
   "address": "Thị trấn Đồng Văn, huyện Đồng Văn, Hà Giang",
   "category": "Điểm tham quan",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hagiang-pho-co-dong-van-afa51bef"
  },
  {
   "id": "hagiang-thuyen-nho-que",
@@ -893,7 +905,8 @@
   "outdoor": true,
   "address": "Xã Trường Yên, huyện Hoa Lư, Ninh Bình",
   "category": "Danh thắng",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "ninhbinh-trang-an-f48d47b1"
  },
  {
   "id": "ninhbinh-hang-mua",
@@ -917,7 +930,8 @@
   "outdoor": true,
   "address": "Thôn Khê Đầu Hạ, xã Ninh Xuân, huyện Hoa Lư, Ninh Bình",
   "category": "Điểm check-in",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "ninhbinh-hang-mua-6a554ce4"
  },
  {
   "id": "ninhbinh-bai-dinh",
@@ -939,7 +953,8 @@
   "outdoor": true,
   "address": "Xã Gia Sinh, huyện Gia Viễn, Ninh Bình",
   "category": "Tâm linh",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "ninhbinh-bai-dinh-bc6f2ab7"
  },
  {
   "id": "ninhbinh-hoa-lu",
@@ -961,7 +976,8 @@
   "outdoor": true,
   "address": "Xã Trường Yên, huyện Hoa Lư, Ninh Bình",
   "category": "Di tích",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "ninhbinh-hoa-lu-23a61728"
  },
  {
   "id": "ninhbinh-thuyen-tam-coc",
@@ -1142,7 +1158,8 @@
   "outdoor": true,
   "address": "Cảng tàu khách quốc tế Hạ Long, phường Bãi Cháy, TP. Hạ Long",
   "category": "Danh thắng",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "halong-vinh-ha-long-a48a49eb"
  },
  {
   "id": "halong-hang-sung-sot",
@@ -1164,7 +1181,8 @@
   "outdoor": false,
   "address": "Đảo Bồ Hòn, Vịnh Hạ Long, TP. Hạ Long",
   "category": "Hang động",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "halong-hang-sung-sot-3cf1a00e"
  },
  {
   "id": "halong-dao-ti-top",
@@ -1183,7 +1201,8 @@
   "tags": [
    "biển"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "halong-dao-ti-top-a1c4e31b"
  },
  {
   "id": "halong-bai-chay",
@@ -1202,7 +1221,8 @@
   "tags": [
    "chill"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "halong-bai-chay-64abf9e8"
  },
  {
   "id": "halong-du-thuyen-1-ngay",
@@ -1392,7 +1412,8 @@
   "outdoor": true,
   "address": "Đường 23/8, phường Thuận Hòa, TP. Huế",
   "category": "Di tích",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-dai-noi-fb6c18ad"
  },
  {
   "id": "hue-thien-mu",
@@ -1414,7 +1435,8 @@
   "outdoor": true,
   "address": "Đồi Hà Khê, phường Kim Long, TP. Huế",
   "category": "Tâm linh",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-thien-mu-cac5676c"
  },
  {
   "id": "hue-lang-khai-dinh",
@@ -1436,7 +1458,8 @@
   "outdoor": true,
   "address": "Xã Thủy Bằng, thị xã Hương Thủy, Thừa Thiên Huế",
   "category": "Di tích",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-lang-khai-dinh-6bb6451a"
  },
  {
   "id": "hue-lang-tu-duc",
@@ -1457,7 +1480,8 @@
    "chill"
   ],
   "outdoor": true,
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-lang-tu-duc-57e40424"
  },
  {
   "id": "hue-thuyen-rong",
@@ -1646,7 +1670,8 @@
   "outdoor": true,
   "address": "Thôn An Sơn, Xã Hòa Ninh, Huyện Hòa Vang",
   "category": "Khu du lịch",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "danang-ba-na-9570a1b2"
  },
  {
   "id": "danang-son-tra",
@@ -1670,7 +1695,8 @@
   "outdoor": true,
   "address": "Phường Thọ Quang, Quận Sơn Trà",
   "category": "Thiên nhiên",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "danang-son-tra-f9d65506"
  },
  {
   "id": "danang-ngu-hanh-son",
@@ -1693,7 +1719,8 @@
   "outdoor": true,
   "address": "81 Huyền Trân Công Chúa, Phường Hòa Hải, Quận Ngũ Hành Sơn",
   "category": "Danh thắng",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "danang-ngu-hanh-son-25ae644d"
  },
  {
   "id": "danang-cau-rong",
@@ -1716,7 +1743,8 @@
   "outdoor": true,
   "address": "Đường Nguyễn Văn Linh, Phường Phước Ninh, Quận Hải Châu",
   "category": "Điểm tham quan",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "danang-cau-rong-952120c3"
  },
  {
   "id": "danang-tour-hai-van",
@@ -1894,7 +1922,8 @@
    "văn hoá",
    "chill"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "hoian-pho-co-hoi-an-0dbbedba"
  },
  {
   "id": "hoian-chua-cau",
@@ -1913,7 +1942,8 @@
   "tags": [
    "văn hoá"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "hoian-chua-cau-34e5dc64"
  },
  {
   "id": "hoian-rung-dua",
@@ -1932,7 +1962,8 @@
   "tags": [
    "chill"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "hoian-rung-dua-e6667b44"
  },
  {
   "id": "hoian-bien-an-bang",
@@ -1952,7 +1983,8 @@
    "biển",
    "chill"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "hoian-bien-an-bang-403c97c9"
  },
  {
   "id": "hoian-hoa-dang",
@@ -2126,7 +2158,8 @@
   "tags": [
    "chill"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "dalat-ho-xuan-huong-9940524b"
  },
  {
   "id": "dalat-doi-che-cau-dat",
@@ -2146,7 +2179,8 @@
    "núi",
    "chill"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "dalat-doi-che-cau-dat-78d436f0"
  },
  {
   "id": "dalat-thac-datanla",
@@ -2165,7 +2199,8 @@
   "tags": [
    "núi"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "dalat-thac-datanla-ca6392e6"
  },
  {
   "id": "dalat-nha-tho-con-ga",
@@ -2184,7 +2219,8 @@
   "tags": [
    "văn hoá"
   ],
-  "outdoor": false
+  "outdoor": false,
+  "photo": "dalat-nha-tho-con-ga-fbd10d65"
  },
  {
   "id": "dalat-cap-treo-truc-lam",
@@ -2357,7 +2393,8 @@
   "tags": [
    "văn hoá"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "nhatrang-thap-ba-284c3417"
  },
  {
   "id": "nhatrang-vinh-nha-trang",
@@ -2377,7 +2414,8 @@
    "biển",
    "chill"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "nhatrang-vinh-nha-trang-5b635873"
  },
  {
   "id": "nhatrang-hon-chong",
@@ -2396,7 +2434,8 @@
   "tags": [
    "biển"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "nhatrang-hon-chong-4fa43ce5"
  },
  {
   "id": "nhatrang-bien-tran-phu",
@@ -2416,7 +2455,8 @@
    "biển",
    "chill"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "nhatrang-bien-tran-phu-60414213"
  },
  {
   "id": "nhatrang-cap-treo-vinpearl",
@@ -2591,7 +2631,8 @@
    "biển",
    "chill"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "quynhon-eo-gio-ccc02c9f"
  },
  {
   "id": "quynhon-ky-co",
@@ -2611,7 +2652,8 @@
    "biển",
    "chill"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "quynhon-ky-co-17267534"
  },
  {
   "id": "quynhon-thap-doi",
@@ -2630,7 +2672,8 @@
   "tags": [
    "văn hoá"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "quynhon-thap-doi-d2e9abe5"
  },
  {
   "id": "quynhon-ghenh-rang",
@@ -2650,7 +2693,8 @@
    "văn hoá",
    "biển"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "quynhon-ghenh-rang-7f68a325"
  },
  {
   "id": "quynhon-ca-no-ky-co",
@@ -2824,7 +2868,8 @@
    "biển",
    "chill"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "phuquoc-bai-sao-31edb92a"
  },
  {
   "id": "phuquoc-dinh-cau",
@@ -2843,7 +2888,8 @@
   "tags": [
    "văn hoá"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "phuquoc-dinh-cau-43831468"
  },
  {
   "id": "phuquoc-suoi-tranh",
@@ -2862,7 +2908,8 @@
   "tags": [
    "núi"
   ],
-  "outdoor": true
+  "outdoor": true,
+  "photo": "phuquoc-suoi-tranh-97efebfb"
  },
  {
   "id": "phuquoc-nha-tu-phu-quoc",
@@ -2881,7 +2928,8 @@
   "tags": [
    "văn hoá"
   ],
-  "outdoor": false
+  "outdoor": false,
+  "photo": "phuquoc-nha-tu-phu-quoc-1f5f7b06"
  },
  {
   "id": "phuquoc-cap-treo-hon-thom",
@@ -3077,7 +3125,8 @@
   "lat": 16.075626,
   "lng": 108.246878,
   "name": "Bãi biển Mỹ Khê",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "danang-bai-bien-my-khe-8a3e12c8"
  },
  {
   "id": "danang-chua-linh-ung-bai-but",
@@ -3099,7 +3148,8 @@
   "lat": 16.004283,
   "lng": 108.264347,
   "name": "Chùa Linh Ứng Bãi Bụt",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "danang-chua-linh-ung-bai-but-fd0ff31e"
  },
  {
   "id": "danang-cho-con",
@@ -3121,7 +3171,8 @@
   "lat": 16.068128,
   "lng": 108.214521,
   "name": "Chợ Cồn",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "danang-cho-con-95fd7724"
  },
  {
   "id": "danang-cong-vien-apec",
@@ -3165,7 +3216,8 @@
   "lat": 16.060121,
   "lng": 108.223084,
   "name": "Bảo tàng Điêu khắc Chăm",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "danang-bao-tang-dieu-khac-cham-50263e94"
  },
  {
   "id": "danang-cho-dem-helio",
@@ -3210,7 +3262,8 @@
   "lat": 16.055321,
   "lng": 108.172454,
   "name": "Cầu quay sông Hàn",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "danang-cau-quay-song-han-828cee83"
  },
  {
   "id": "danang-gieng-troi",
@@ -3256,7 +3309,8 @@
   "lat": 16.007566,
   "lng": 108.267389,
   "name": "Bãi biển Non Nước",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "danang-bai-bien-non-nuoc-687d6fdd"
  },
  {
   "id": "danang-naman-retreat",
@@ -3595,7 +3649,8 @@
   "lat": 23.275101,
   "lng": 105.324426,
   "name": "Chợ phiên Đồng Văn",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hagiang-cho-phien-dong-van-2261c352"
  },
  {
   "id": "hagiang-cong-troi-quan-ba",
@@ -3618,7 +3673,8 @@
   "lat": 23.049316,
   "lng": 104.993021,
   "name": "Cổng trời Quản Bạ",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hagiang-cong-troi-quan-ba-dfcd2f00"
  },
  {
   "id": "hagiang-ban-lo-lo-chai",
@@ -3797,7 +3853,8 @@
   "lat": 20.948677,
   "lng": 107.097556,
   "name": "Bảo tàng Quảng Ninh",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "halong-bao-tang-quang-ninh-3ca62a3f"
  },
  {
   "id": "halong-pho-co-bai-chay",
@@ -3843,7 +3900,8 @@
   "lat": 20.944388,
   "lng": 107.043169,
   "name": "Bãi biển Bãi Cháy",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "halong-bai-bien-bai-chay-b873351e"
  },
  {
   "id": "halong-cau-bai-chay",
@@ -3865,7 +3923,8 @@
   "lat": 20.972996,
   "lng": 107.013722,
   "name": "Cầu Bãi Cháy",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "halong-cau-bai-chay-09bdcd83"
  },
  {
   "id": "halong-nui-bai-tho",
@@ -3910,7 +3969,8 @@
   "lat": 21.068551,
   "lng": 106.764226,
   "name": "Chùa Ba Vàng",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "halong-chua-ba-vang-5f7c6b07"
  },
  {
   "id": "halong-dao-tuan-chau",
@@ -3933,7 +3993,8 @@
   "lat": 20.935828,
   "lng": 106.994123,
   "name": "Đảo Tuần Châu",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "halong-dao-tuan-chau-d23e222d"
  },
  {
   "id": "halong-wyndham-legend-halong",
@@ -4315,7 +4376,8 @@
   "lat": 21.036783,
   "lng": 105.834689,
   "name": "Lăng Chủ tịch Hồ Chí Minh",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-lang-chu-tich-ho-chi-minh-66935a68"
  },
  {
   "id": "hanoi-ho-guom-2",
@@ -4338,7 +4400,8 @@
   "lat": 21.02217,
   "lng": 105.85178,
   "name": "Hồ Gươm",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-ho-guom-2-461f5478"
  },
  {
   "id": "hanoi-nha-tho-lon-ha-noi",
@@ -4361,7 +4424,8 @@
   "lat": 21.028648,
   "lng": 105.848856,
   "name": "Nhà thờ Lớn Hà Nội",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-nha-tho-lon-ha-noi-e73b48db"
  },
  {
   "id": "hanoi-cau-long-bien",
@@ -4384,7 +4448,8 @@
   "lat": 21.023159,
   "lng": 105.878863,
   "name": "Cầu Long Biên",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-cau-long-bien-5695dcf3"
  },
  {
   "id": "hanoi-bao-tang-dan-toc-hoc-viet-nam",
@@ -4406,7 +4471,8 @@
   "lat": 21.04084,
   "lng": 105.797799,
   "name": "Bảo tàng Dân tộc học Việt Nam",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-bao-tang-dan-toc-hoc-viet-nam-29bd788d"
  },
  {
   "id": "hanoi-ho-tay",
@@ -4428,7 +4494,8 @@
   "lat": 21.07802,
   "lng": 105.817847,
   "name": "Hồ Tây",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-ho-tay-49a61b99"
  },
  {
   "id": "hanoi-pho-duong-tau",
@@ -4451,7 +4518,8 @@
   "lat": 21.029582,
   "lng": 105.843319,
   "name": "Phố đường tàu",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-pho-duong-tau-6a32fdce"
  },
  {
   "id": "hanoi-nha-tu-hoa-lo",
@@ -4473,7 +4541,8 @@
   "lat": 21.025422,
   "lng": 105.846509,
   "name": "Nhà tù Hỏa Lò",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-nha-tu-hoa-lo-ea4ae139"
  },
  {
   "id": "hanoi-cong-vien-thu-le",
@@ -4495,7 +4564,8 @@
   "lat": 21.030721,
   "lng": 105.806948,
   "name": "Công viên Thủ Lệ",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-cong-vien-thu-le-376784da"
  },
  {
   "id": "hanoi-pho-sach-ha-noi",
@@ -4518,7 +4588,8 @@
   "lat": 21.02493,
   "lng": 105.847861,
   "name": "Phố sách Hà Nội",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-pho-sach-ha-noi-21366258"
  },
  {
   "id": "hanoi-chua-tran-quoc",
@@ -4540,7 +4611,8 @@
   "lat": 21.047884,
   "lng": 105.836837,
   "name": "Chùa Trấn Quốc",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hanoi-chua-tran-quoc-37da7824"
  },
  {
   "id": "hanoi-capella-hanoi",
@@ -4788,7 +4860,8 @@
   "lat": 16.468888,
   "lng": 107.588867,
   "name": "Cầu Trường Tiền",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-cau-truong-tien-4b635613"
  },
  {
   "id": "hue-doi-vong-canh",
@@ -4832,7 +4905,8 @@
   "lat": 16.47253,
   "lng": 107.588688,
   "name": "Chợ Đông Ba",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-cho-dong-ba-a60615a4"
  },
  {
   "id": "hue-lang-minh-mang",
@@ -4854,7 +4928,8 @@
   "lat": 16.387755,
   "lng": 107.567783,
   "name": "Lăng Minh Mạng",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-lang-minh-mang-35e40aa9"
  },
  {
   "id": "hue-cung-an-dinh",
@@ -4876,7 +4951,8 @@
   "lat": 16.456634,
   "lng": 107.598309,
   "name": "Cung An Định",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-cung-an-dinh-88c6be43"
  },
  {
   "id": "hue-lang-huong-thuy-xuan",
@@ -4898,7 +4974,8 @@
   "lat": 16.433997,
   "lng": 107.56267,
   "name": "Làng hương Thủy Xuân",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-lang-huong-thuy-xuan-46672ee7"
  },
  {
   "id": "hue-ho-thuy-tien",
@@ -4920,7 +4997,8 @@
   "lat": 16.409931,
   "lng": 107.576318,
   "name": "Hồ Thủy Tiên",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-ho-thuy-tien-01331c2f"
  },
  {
   "id": "hue-dam-chuon",
@@ -4943,7 +5021,8 @@
   "lat": 16.51815,
   "lng": 107.644458,
   "name": "Đầm Chuồn",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-dam-chuon-f9140762"
  },
  {
   "id": "hue-chua-tu-hieu",
@@ -4965,7 +5044,8 @@
   "lat": 16.43891,
   "lng": 107.571989,
   "name": "Chùa Từ Hiếu",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-chua-tu-hieu-b8536e7a"
  },
  {
   "id": "hue-bien-thuan-an",
@@ -4987,7 +5067,8 @@
   "lat": 16.44014,
   "lng": 107.582619,
   "name": "Biển Thuận An",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "hue-bien-thuan-an-f38aaa86"
  },
  {
   "id": "hue-nha-vuon-an-hien",
@@ -5233,7 +5314,8 @@
   "lat": 20.216343,
   "lng": 105.937457,
   "name": "Tam Cốc - Bích Động",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "ninhbinh-tam-coc-bich-dong-628dd362"
  },
  {
   "id": "ninhbinh-dam-van-long",
@@ -5255,7 +5337,8 @@
   "lat": 20.344766,
   "lng": 105.877478,
   "name": "Đầm Vân Long",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "ninhbinh-dam-van-long-13002ff9"
  },
  {
   "id": "ninhbinh-vuon-quoc-gia-cuc-phuong",
@@ -5278,7 +5361,8 @@
   "lat": 20.316284,
   "lng": 105.617659,
   "name": "Vườn quốc gia Cúc Phương",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "ninhbinh-vuon-quoc-gia-cuc-phuong-91f27fdd"
  },
  {
   "id": "ninhbinh-thung-nham",
@@ -5300,7 +5384,8 @@
   "lat": 20.220377,
   "lng": 105.892609,
   "name": "Thung Nham",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "ninhbinh-thung-nham-85dc7c2a"
  },
  {
   "id": "ninhbinh-nha-tho-da-phat-diem",
@@ -5322,7 +5407,8 @@
   "lat": 20.093004,
   "lng": 106.079472,
   "name": "Nhà thờ đá Phát Diệm",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "ninhbinh-nha-tho-da-phat-diem-ef3f1c29"
  },
  {
   "id": "ninhbinh-dong-am-tien",
@@ -5345,7 +5431,8 @@
   "lat": 20.279143,
   "lng": 105.910329,
   "name": "Động Am Tiên",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "ninhbinh-dong-am-tien-422def45"
  },
  {
   "id": "ninhbinh-tam-coc-garden-resort",
@@ -5686,7 +5773,8 @@
   "lat": 22.33474,
   "lng": 103.840619,
   "name": "Fansipan Legend",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "sapa-fansipan-legend-a27082e2"
  },
  {
   "id": "sapa-ban-ta-van",
@@ -5709,7 +5797,8 @@
   "lat": 22.340244,
   "lng": 103.853342,
   "name": "Bản Tả Van",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "sapa-ban-ta-van-f3c00499"
  },
  {
   "id": "sapa-moana-sa-pa",
@@ -5754,7 +5843,8 @@
   "lat": 22.38754,
   "lng": 103.88364,
   "name": "Bản Tả Phìn",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "sapa-ban-ta-phin-20c93faf"
  },
  {
   "id": "sapa-cho-sa-pa",
@@ -5777,7 +5867,8 @@
   "lat": 22.338292,
   "lng": 103.851984,
   "name": "Chợ Sa Pa",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "sapa-cho-sa-pa-093ece1b"
  },
  {
   "id": "sapa-cau-may",
@@ -6019,7 +6110,8 @@
    "https://www.openstreetmap.org"
   ],
   "name": "Khu bảo tồn thiên nhiên Pù Luông",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "puluong-khu-bao-ton-thien-nhien-pu-luong-ff7c1299"
  },
  {
   "id": "puluong-ban-don",
@@ -6396,7 +6488,8 @@
    "https://www.openstreetmap.org"
   ],
   "name": "Thiên Đường Mây Tà Xùa",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "taxua-thien-duong-may-ta-xua-454d9f0a"
  },
  {
   "id": "taxua-cay-co-don-ta-xua",
@@ -6772,7 +6865,8 @@
    "https://www.openstreetmap.org"
   ],
   "name": "Núi Bà Đen",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "tayninh-nui-ba-den-0f839865"
  },
  {
   "id": "tayninh-nui-phung",
@@ -6873,7 +6967,8 @@
    "https://www.openstreetmap.org"
   ],
   "name": "Tòa Thánh Tây Ninh",
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "photo": "tayninh-toa-thanh-tay-ninh-987f4ee9"
  },
  {
   "id": "tayninh-nhat-quy-hotel",

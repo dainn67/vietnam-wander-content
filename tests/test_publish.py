@@ -1,13 +1,12 @@
 import hashlib
 import json
-import shutil
 import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
 
 import content
-from wander_content import config
+from tests.photo_free import copy_data
 from wander_content.catalog_io import load, save
 from wander_content.publish import diff, next_version, publish
 
@@ -19,8 +18,7 @@ class PublishTest(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name)
         self.data, self.public = root / "data", root / "public"
-        shutil.copytree(config.DATA_DIR, self.data, ignore=shutil.ignore_patterns("photos"))
-        (self.data / "photos.json").write_text("{}")
+        copy_data(self.data)
         (self.data / "published_ids.txt").write_text("")
 
     def tearDown(self):

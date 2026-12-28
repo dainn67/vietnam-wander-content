@@ -1,13 +1,13 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
 
-from wander_content import config
-from wander_content.catalog_io import load
+from tests.photo_free import base
 from wander_content.commons import Candidate, search
 from wander_content.photos import fill, pick
 
-BASE = load(config.DATA_DIR)
+BASE = base()
 
 
 def cand(w, h, lic="CC BY 4.0", src="https://commons.wikimedia.org/wiki/File:A.jpg", title="A"):
@@ -41,6 +41,16 @@ class CommonsTest(unittest.TestCase):
         self.assertEqual((c.width, c.height, c.thumb_width, c.thumb_height), (4000, 3000, 800, 600))
         self.assertEqual(c.title, "Hồ Xuân Hương")
         self.assertIn("iiurlwidth=800", asked[0])
+
+    def test_search_error_is_not_no_photo(self):
+        busy = {"error": {"code": "cirrussearch-too-busy-error"}}
+        with self.assertRaisesRegex(RuntimeError, "too-busy"):
+            search("Tràng An", 800, http=lambda url: busy)
+
+    def test_author_without_link(self):
+        page = json.loads(json.dumps(ANSWER))
+        page["query"]["pages"]["2"]["imageinfo"][0]["extmetadata"]["Artist"]["value"] = "https://flickr.com/x/ Ana"
+        self.assertEqual(search("x", 800, http=lambda url: page)[0].author, "Ana")
 
     def test_pick_prefers_landscape_wide_allowed(self):
         cs = [cand(1200, 1600), cand(700, 500), cand(1600, 1000, lic="CC BY-NC 2.0"),

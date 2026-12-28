@@ -60,6 +60,8 @@ def _candidates(http, width: int, select: dict) -> list[Candidate]:
     params = {"action": "query", "format": "json", **select, "prop": "imageinfo",
               "iiprop": "url|size|extmetadata|mime", "iiurlwidth": str(width)}
     data = http(f"{API}?{urllib.parse.urlencode(params)}")
+    if data.get("error"):  # e.g. search too busy: not the same as "no photo"
+        raise RuntimeError(f"Commons: {data['error'].get('code', 'error')}")
     pages = sorted((data.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
     out = []
     for p in pages:
@@ -76,7 +78,8 @@ def _candidates(http, width: int, select: dict) -> list[Candidate]:
             title=title, thumb_url=info["thumburl"],
             width=int(info.get("width", 0)), height=int(info.get("height", 0)),
             thumb_width=int(info.get("thumbwidth", width)), thumb_height=int(info.get("thumbheight", 0)),
-            author=field("Artist"), license=field("LicenseShortName"),
+            # Some authors come with a bare link in front of the name.
+            author=" ".join(re.sub(r"https?://\S+", "", field("Artist")).split()) or field("Artist"), license=field("LicenseShortName"),
             license_url=field("LicenseUrl"), source=info.get("descriptionurl", ""),
         ))
     return out

@@ -2,12 +2,12 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from wander_content import config
+from tests.photo_free import base
 from wander_content.catalog_io import load, save
 from wander_content.checker import check
 from wander_content.photos import license_name
 
-BASE = load(config.DATA_DIR)
+BASE = base()
 
 
 def credit(**over):
