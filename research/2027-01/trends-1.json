@@ -1,0 +1,53 @@
+{
+ "month": 1,
+ "tiktokKeywords": [
+  "mai anh đào Đà Lạt tháng 1",
+  "săn mây Tà Xùa",
+  "Phú Quốc tháng 1",
+  "săn tuyết Sa Pa",
+  "hoa đào rừng Sa Pa",
+  "Nha Trang tháng 1",
+  "núi Bà Đen Tây Ninh",
+  "làng hương Quảng Phú Cầu"
+ ],
+ "seasonalDestinationIds": [
+  "dalat",
+  "phuquoc",
+  "taxua",
+  "sapa",
+  "nhatrang",
+  "tayninh"
+ ],
+ "dishPlaceIds": [
+  "dalat-banh-trang-nuong",
+  "phuquoc-bun-quay",
+  "sapa-lau-ca-hoi",
+  "nhatrang-nem-nuong-ninh-hoa",
+  "phuquoc-goi-ca-trich"
+ ],
+ "sampleTemplateIds": [
+  "dalat-3d",
+  "phuquoc-4d",
+  "taxua-2d",
+  "sapa-3d"
+ ],
+ "reasons": {
+  "dalat": "Mùa mai anh đào, phố núi nhuộm hồng đầu năm",
+  "phuquoc": "Mùa khô nắng nhẹ, biển êm, hợp trốn lạnh",
+  "taxua": "Vẫn đang mùa săn mây, sáng sớm dễ gặp biển mây",
+  "sapa": "Đào rừng vào mùa, rét đậm có thể gặp băng tuyết",
+  "nhatrang": "Ít mưa, chưa vào cao điểm nên dễ đặt phòng",
+  "tayninh": "Mùa khô, hợp leo núi Bà Đen và đi lễ đầu năm"
+ },
+ "sources": [
+  "https://vietnam.travel/vi/node/1785",
+  "https://vietnamnews.vn/life-style/1765171/vietnamese-prefer-visiting-domestic-destinations-during-tet-2026.html",
+  "https://vinwonders.com/vi/wonderpedia/news/thoi-tiet-phu-quoc-thang-1/",
+  "https://vietnam.travel/jp/node/1572",
+  "https://news.laodong.vn/du-lich/kham-pha/5-toa-do-ngam-hoa-xuan-no-ro-dep-nhat-mien-bac-ngay-giap-tet-1644755.html",
+  "https://vinwonders.com/vi/wonderpedia/news/thoi-tiet-nha-trang-thang-1/",
+  "https://baodautu.vn/du-lich-nam-2027-khi-cam-xuc-va-cong-nghe-dinh-hinh-nhung-hanh-trinh-moi-d756361.html",
+  "https://vnexpress.net/chuoi-hoat-dong-don-nam-moi-2027-tai-nui-ba-den-5160558.html",
+  "https://baoquocte.vn/mien-bac-di-choi-tet-duong-lich-2027-o-dau-485817.html"
+ ]
+}

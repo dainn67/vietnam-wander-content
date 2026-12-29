@@ -69,6 +69,47 @@
     "dalat": "Mùa mai anh đào và dã quỳ",
     "sapa": "Mùa đông, có thể gặp băng tuyết trên Fansipan"
    }
+  },
+  "1": {
+   "tiktokKeywords": [
+    "mai anh đào Đà Lạt tháng 1",
+    "săn mây Tà Xùa",
+    "Phú Quốc tháng 1",
+    "săn tuyết Sa Pa",
+    "hoa đào rừng Sa Pa",
+    "Nha Trang tháng 1",
+    "núi Bà Đen Tây Ninh",
+    "làng hương Quảng Phú Cầu"
+   ],
+   "seasonalDestinationIds": [
+    "dalat",
+    "phuquoc",
+    "taxua",
+    "sapa",
+    "nhatrang",
+    "tayninh"
+   ],
+   "dishPlaceIds": [
+    "dalat-banh-trang-nuong",
+    "phuquoc-bun-quay",
+    "sapa-lau-ca-hoi",
+    "nhatrang-nem-nuong-ninh-hoa",
+    "phuquoc-goi-ca-trich"
+   ],
+   "sampleTemplateIds": [
+    "dalat-3d",
+    "phuquoc-4d",
+    "taxua-2d",
+    "sapa-3d"
+   ],
+   "reasons": {
+    "dalat": "Mùa mai anh đào, phố núi nhuộm hồng đầu năm",
+    "phuquoc": "Mùa khô nắng nhẹ, biển êm, hợp trốn lạnh",
+    "taxua": "Vẫn đang mùa săn mây, sáng sớm dễ gặp biển mây",
+    "sapa": "Đào rừng vào mùa, rét đậm có thể gặp băng tuyết",
+    "nhatrang": "Ít mưa, chưa vào cao điểm nên dễ đặt phòng",
+    "tayninh": "Mùa khô, hợp leo núi Bà Đen và đi lễ đầu năm"
+   }
   }
  }
 }
